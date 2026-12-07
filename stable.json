@@ -1,0 +1,16 @@
+{
+  "channel": "stable",
+  "packageName": "io.github.karlagathon.signumpdf",
+  "versionCode": 24,
+  "versionName": "1.2.6",
+  "apkUrl": "https://github.com/KarlAgathon/SignumPDF-updates/releases/download/v1.2.6/SIGNUM-PDF-v1.2.6.apk",
+  "sha256": "65048e0ce8cecf93ed80e5ac423179c70ef7269ab14a4bea901b103b2277b2fb",
+  "certSha256": "c62672aa3282d152ccdc62426bce3e01822f7ed0a68ce8ee831bf7baf600929b",
+  "minSdk": 26,
+  "published": "2026-12-07",
+  "notes": {
+    "bs": "• Automatski update: SIGNUM sam javlja kad izađe nova verzija\n• Skener: više ne odsijeca kartice i dokumente; Auto čuva boje, lica i sitan tekst\n• Potpis s kartice ili papira prepoznaje se cijeli, uvijek uz ručni izbor\n• Način čitanja: zum s dva prsta, listanje kao knjiga, prava svjetlina, preko cijelog ekrana; prikazuje i nespremljene izmjene\n• Otvorene knjige: lijeva, desna, obje ili cijeli raspon; ispravljanje savijenih stranica\n• Slabo svjetlo, prekidač za drhtavu ruku, verzije dokumenta, jednostavniji „Zadani PDF“",
+    "en": "• Automatic updates: SIGNUM tells you when a new version is out\n• Scanner: no more cut-off cards or pages; Auto keeps colours, faces and fine print\n• Signatures on cards or paper are found whole, always with manual selection\n• Reading mode: pinch zoom, book-like page turn, real brightness, full screen; shows unsaved edits too\n• Open books: left, right, both or the whole spread; curved pages straightened\n• Low light, a shaking-hands switch, document versions, simpler \"Default PDF app\"",
+    "de": "• Automatische Updates: SIGNUM meldet sich, wenn eine neue Version da ist\n• Scanner: Karten und Seiten werden nicht mehr abgeschnitten; Auto erhält Farben, Gesichter und feine Schrift\n• Unterschriften auf Karten oder Papier werden vollständig erkannt, immer mit manueller Auswahl\n• Lesemodus: Zoomen mit zwei Fingern, Umblättern wie im Buch, echte Helligkeit, Vollbild; zeigt auch ungespeicherte Änderungen\n• Offene Bücher: links, rechts, beide oder die ganze Doppelseite; gewölbte Seiten werden begradigt\n• Schwaches Licht, Schalter für zitternde Hände, Dokumentversionen, einfachere „Standard-PDF-App“"
+  }
+}
