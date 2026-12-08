@@ -1,17 +1,17 @@
 {
   "channel": "stable",
   "packageName": "io.github.karlagathon.signumpdf",
-  "versionCode": 26,
-  "versionName": "1.2.8",
-  "apkUrl": "https://github.com/KarlAgathon/SignumPDF-updates/releases/download/v1.2.8/SIGNUM-PDF-v1.2.8-TEST.apk",
-  "sha256": "10a0875e0022e9f5688ee49717d815915f25a4afefd9b5be01d1fb7602014d20",
-  "sizeBytes": 390444611,
+  "versionCode": 25,
+  "versionName": "1.2.7",
+  "apkUrl": "https://github.com/KarlAgathon/SignumPDF-updates/releases/download/v1.2.7/SIGNUM-PDF-v1.2.7-TEST.apk",
+  "sha256": "6b2caa4251a70ad7bcef5ab1b1a32f3e2c7c825cc191d1359d152bd5993d25e6",
+  "sizeBytes": 313477345,
   "certSha256": "c62672aa3282d152ccdc62426bce3e01822f7ed0a68ce8ee831bf7baf600929b",
   "minSdk": 26,
-  "published": "2026-12-08",
+  "published": "2026-12-07",
   "notes": {
-    "bs": "SIGNUM PDF 1.2.8 – pametniji skener\n• Novi model za ivice: kartica, pasoš i stranica se nalaze tačno i na šarenoj ili sivoj podlozi, i kad telefon držite pod uglom. Radi offline.\n• Okretanje kartice: poslije prednje strane velika poruka „Okrenite karticu“; stražnja strana se prima tek kad je stvarno okrenuta.\n• Potpis na kartici: traži se na fotografiji kartice u punoj rezoluciji; štampani naslovi više nisu „potpis“.\n• Bez prelomljenih riječi: poruke o potpisu i mutnoj slici čitljive i s velikim fontom.\n• Novi prozor za ažuriranje: jasno šta je novo, jedan dodir za instalaciju.",
-    "en": "SIGNUM PDF 1.2.8 – a smarter scanner\n• New edge model: card, passport and page are found accurately on patterned or grey backgrounds and with the phone at an angle. Works offline.\n• Turning the card: after the front a big \"Turn the card over\"; the back is taken only once it is really turned.\n• Signature on a card: searched on the card photo at full resolution; printed titles are no longer taken for a signature.\n• No broken words: signature and blur messages stay readable with large text.\n• New update window: clearly shows what's new, one tap to install.",
-    "de": "SIGNUM PDF 1.2.8 – ein klügerer Scanner\n• Neues Kantenmodell: Karte, Pass und Seite werden auch auf gemusterten oder grauen Unterlagen und bei schräg gehaltenem Handy genau gefunden. Funktioniert offline.\n• Karte umdrehen: nach der Vorderseite ein großes „Karte umdrehen“; die Rückseite wird erst aufgenommen, wenn sie wirklich umgedreht ist.\n• Unterschrift auf der Karte: wird auf dem Kartenfoto in voller Auflösung gesucht; gedruckte Überschriften gelten nicht mehr als Unterschrift.\n• Keine getrennten Wörter: Meldungen zu Unterschrift und Unschärfe bleiben auch mit großer Schrift lesbar.\n• Neues Update-Fenster: zeigt klar, was neu ist, ein Tipp zum Installieren."
+    "bs": "SIGNUM PDF 1.2.7 – hitna ispravka skenera\n• Lična karta i pasoš: biraju se u „Format“, kamera pokazuje prozirni okvir u obliku kartice ili pasoša.\n• Lična karta: prednja strana → „Okrenite karticu“ → stražnja strana → obje na jednoj stranici. Ista strana se više ne snima više puta.\n• Nikad samo pola kartice: uvijek se uzima cijeli predmet, ne unutrašnji dio.\n• Okvir ne „skače“: snimanje tek kad okvir miruje; bolji rubovi na šarenim i sivim podlogama.\n• Prepoznavanje potpisa iznova: samo rukom pisano (crna, plava olovka), nikad štampani tekst; više potpisa na obrascu.\n• Novi izbor formata s ikonama i opisom, „Automatski“ prvi.\n• Umjesto poruke o filterima mala tačkica na dugmetu Filter.\n• Veliki font: riječi se više ne lome na pola.\n• Čitač: zumiranje više ne uvlači susjednu stranicu.\n• Hrvatski prijevod ispravljen (Resetiraj, Prozirna …).",
+    "en": "SIGNUM PDF 1.2.7 – urgent scanner fix\n• ID card and passport: chosen under \"Format\"; the camera shows a transparent card- or passport-shaped guide.\n• ID card: front → \"Turn the card over\" → back → both on one page. The same side is no longer captured several times.\n• Never half a card: the whole object is taken, not an inner part.\n• No jumping outline: capture only when it stands still; better edges on patterned and grey backgrounds.\n• Signature detection rebuilt: only handwriting (black or blue pen), never printed text; several signatures on a form.\n• New format choice with icons and descriptions, \"Automatic\" first.\n• A small dot on the Filter button instead of the filter message.\n• Large text: words no longer break in the middle.\n• Reader: zooming no longer pulls in the next page.\n• Croatian wording corrected.",
+    "de": "SIGNUM PDF 1.2.7 – dringende Scanner-Korrektur\n• Ausweis und Reisepass: unter „Format“ wählbar; die Kamera zeigt einen transparenten Rahmen in Karten- bzw. Passform.\n• Ausweis: Vorderseite → „Karte umdrehen“ → Rückseite → beide auf einer Seite. Dieselbe Seite wird nicht mehr mehrfach aufgenommen.\n• Nie mehr eine halbe Karte: immer das ganze Objekt, nicht ein innerer Teil.\n• Kein springender Rahmen: Aufnahme erst, wenn er ruhig steht; bessere Kanten auf gemusterten und grauen Unterlagen.\n• Unterschrifterkennung neu: nur Handschrift (schwarzer oder blauer Stift), nie gedruckter Text; mehrere Unterschriften auf einem Formular.\n• Neue Formatauswahl mit Symbolen und Beschreibung, „Automatisch“ zuerst.\n• Statt der Filter-Meldung ein kleiner Punkt am Filter-Knopf.\n• Große Schrift: Wörter werden nicht mehr in der Mitte getrennt.\n• Leser: Zoomen zieht nicht mehr die Nachbarseite ins Bild.\n• Kroatische Übersetzung korrigiert."
   }
 }
