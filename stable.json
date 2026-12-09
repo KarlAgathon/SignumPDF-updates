@@ -1,16 +1,16 @@
 {
   "channel": "stable",
   "packageName": "io.github.karlagathon.signumpdf",
-  "versionCode": 38,
-  "versionName": "1.3.4",
-  "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.3.4/SIGNUM-PDF-v1.3.4-STABLE.apk",
-  "sha256": "3a17deab3982a918e391c6e995af4ab07da545af45f7a49890dd4c6c8247373f",
-  "sizeBytes": 347831679,
+  "versionCode": 39,
+  "versionName": "1.3.5",
+  "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.3.5/SIGNUM-PDF-v1.3.5-STABLE.apk",
+  "sha256": "8db009b6710a2edbf17b81b5a6a6c0ec6d6a5778b7407f11e05012c67862bc4f",
+  "sizeBytes": 347911077,
   "certSha256": "c62672aa3282d152ccdc62426bce3e01822f7ed0a68ce8ee831bf7baf600929b",
   "minSdk": 26,
   "published": "2026-12-09",
   "notes": {
-    "bs": "- Precizniji rez skena prema okviru iz kamere i uži rubovi oko kartica.\n- Centar za ažuriranje prikazuje zadnju uspješnu provjeru, preuzimanje i Android potvrdu.\n- Sačuvani potpisi su na vrhu, a debljina poteza prikazuje se uzorkom linije.",
-    "en": "- More consistent scan cropping from the camera outline, with tighter margins around cards.\n- Updated Settings and Updates with the last successful check, download status, and Android confirmation.\n- Saved signatures appear first, and drawing widths show a stroke sample."
+    "bs": "- Čitač prilagođava veličinu stranice u pejzažnom prikazu. Veličina i listanje podešavaju se odvojeno.\n- Enhance prikazuje promjene prije primjene i omogućava poređenje s originalom.\n- Lokalno prepoznavanje predlaže poseban način skeniranja za pasoš, ličnu kartu ili vozačku dozvolu.\n- Dorađeni su Backup, Diagnostics, Default PDF app, About, Convert, Security i My signatures.",
+    "en": "- The reader adjusts page scale in landscape and keeps scale and navigation controls separate.\n- Enhance previews the recipe before applying it and compares the same crop with the original.\n- On-device document recognition can suggest passport, identity card and driving licence modes.\n- Updated Backup, Diagnostics, Default PDF app, About, Convert, Security and My signatures."
   }
 }
