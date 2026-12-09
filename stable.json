@@ -1,16 +1,16 @@
 {
   "channel": "stable",
   "packageName": "io.github.karlagathon.signumpdf",
-  "versionCode": 39,
-  "versionName": "1.3.5",
-  "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.3.5/SIGNUM-PDF-v1.3.5-STABLE.apk",
-  "sha256": "8db009b6710a2edbf17b81b5a6a6c0ec6d6a5778b7407f11e05012c67862bc4f",
-  "sizeBytes": 347911077,
+  "versionCode": 40,
+  "versionName": "1.3.6",
+  "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.3.6/SIGNUM-PDF-v1.3.6-STABLE.apk",
+  "sha256": "7238478a8a6ff3e05ab835b4e6e40e9026822546f2d1b1af4a36e6f1b7eb7124",
+  "sizeBytes": 347867206,
   "certSha256": "c62672aa3282d152ccdc62426bce3e01822f7ed0a68ce8ee831bf7baf600929b",
   "minSdk": 26,
   "published": "2026-12-09",
   "notes": {
-    "bs": "- Čitač prilagođava veličinu stranice u pejzažnom prikazu. Veličina i listanje podešavaju se odvojeno.\n- Enhance prikazuje promjene prije primjene i omogućava poređenje s originalom.\n- Lokalno prepoznavanje predlaže poseban način skeniranja za pasoš, ličnu kartu ili vozačku dozvolu.\n- Dorađeni su Backup, Diagnostics, Default PDF app, About, Convert, Security i My signatures.",
-    "en": "- The reader adjusts page scale in landscape and keeps scale and navigation controls separate.\n- Enhance previews the recipe before applying it and compares the same crop with the original.\n- On-device document recognition can suggest passport, identity card and driving licence modes.\n- Updated Backup, Diagnostics, Default PDF app, About, Convert, Security and My signatures."
+    "bs": "- Pregled lične karte ponovo se otvara kao bijela A4 stranica. Prednja strana je iznad zadnje, a jedna strana je centrirana.\n- Prednju i zadnju stranu možeš zasebno obrezati, okrenuti, ponovo snimiti i obraditi.\n- Veličine 100%, 125% i 150% pamte se po skenu i primjenjuju jednako u pregledu i izvezenom PDF-u.\n- Document Auto pauzira nakon odbačenog kadra. Način ID card ili Passport bira korisnik.\n- Vodoravni dokument prolazi automatsko snimanje kad se obrisi kamere i fotografije podudaraju i rubovi su potvrđeni.",
+    "en": "- ID scans open on a white portrait A4 sheet, with front above back and a single side centered.\n- Edit, crop, rotate, retake or enhance the two sides independently.\n- 100%, 125% and 150% are saved per draft and match in preview and PDF export.\n- Document Auto pauses after a rejected capture. Choose ID card or Passport manually.\n- Horizontal documents can pass automatic capture when both outlines agree and the edges are confirmed."
   }
 }
