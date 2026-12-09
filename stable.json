@@ -1,17 +1,16 @@
 {
   "channel": "stable",
   "packageName": "io.github.karlagathon.signumpdf",
-  "versionCode": 25,
-  "versionName": "1.2.7",
-  "apkUrl": "https://github.com/KarlAgathon/SignumPDF-updates/releases/download/v1.2.7/SIGNUM-PDF-v1.2.7-TEST.apk",
-  "sha256": "6b2caa4251a70ad7bcef5ab1b1a32f3e2c7c825cc191d1359d152bd5993d25e6",
-  "sizeBytes": 313477345,
+  "versionCode": 35,
+  "versionName": "1.3.1",
+  "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.3.1/SIGNUM-PDF-v1.3.1-STABLE.apk",
+  "sha256": "0309213976efdfc01880324f02153d60d5cc850b6c7e451a635727e1c6227dfc",
+  "sizeBytes": 347809996,
   "certSha256": "c62672aa3282d152ccdc62426bce3e01822f7ed0a68ce8ee831bf7baf600929b",
   "minSdk": 26,
-  "published": "2026-12-07",
+  "published": "2026-12-09",
   "notes": {
-    "bs": "SIGNUM PDF 1.2.7 – hitna ispravka skenera\n• Lična karta i pasoš: biraju se u „Format“, kamera pokazuje prozirni okvir u obliku kartice ili pasoša.\n• Lična karta: prednja strana → „Okrenite karticu“ → stražnja strana → obje na jednoj stranici. Ista strana se više ne snima više puta.\n• Nikad samo pola kartice: uvijek se uzima cijeli predmet, ne unutrašnji dio.\n• Okvir ne „skače“: snimanje tek kad okvir miruje; bolji rubovi na šarenim i sivim podlogama.\n• Prepoznavanje potpisa iznova: samo rukom pisano (crna, plava olovka), nikad štampani tekst; više potpisa na obrascu.\n• Novi izbor formata s ikonama i opisom, „Automatski“ prvi.\n• Umjesto poruke o filterima mala tačkica na dugmetu Filter.\n• Veliki font: riječi se više ne lome na pola.\n• Čitač: zumiranje više ne uvlači susjednu stranicu.\n• Hrvatski prijevod ispravljen (Resetiraj, Prozirna …).",
-    "en": "SIGNUM PDF 1.2.7 – urgent scanner fix\n• ID card and passport: chosen under \"Format\"; the camera shows a transparent card- or passport-shaped guide.\n• ID card: front → \"Turn the card over\" → back → both on one page. The same side is no longer captured several times.\n• Never half a card: the whole object is taken, not an inner part.\n• No jumping outline: capture only when it stands still; better edges on patterned and grey backgrounds.\n• Signature detection rebuilt: only handwriting (black or blue pen), never printed text; several signatures on a form.\n• New format choice with icons and descriptions, \"Automatic\" first.\n• A small dot on the Filter button instead of the filter message.\n• Large text: words no longer break in the middle.\n• Reader: zooming no longer pulls in the next page.\n• Croatian wording corrected.",
-    "de": "SIGNUM PDF 1.2.7 – dringende Scanner-Korrektur\n• Ausweis und Reisepass: unter „Format“ wählbar; die Kamera zeigt einen transparenten Rahmen in Karten- bzw. Passform.\n• Ausweis: Vorderseite → „Karte umdrehen“ → Rückseite → beide auf einer Seite. Dieselbe Seite wird nicht mehr mehrfach aufgenommen.\n• Nie mehr eine halbe Karte: immer das ganze Objekt, nicht ein innerer Teil.\n• Kein springender Rahmen: Aufnahme erst, wenn er ruhig steht; bessere Kanten auf gemusterten und grauen Unterlagen.\n• Unterschrifterkennung neu: nur Handschrift (schwarzer oder blauer Stift), nie gedruckter Text; mehrere Unterschriften auf einem Formular.\n• Neue Formatauswahl mit Symbolen und Beschreibung, „Automatisch“ zuerst.\n• Statt der Filter-Meldung ein kleiner Punkt am Filter-Knopf.\n• Große Schrift: Wörter werden nicht mehr in der Mitte getrennt.\n• Leser: Zoomen zieht nicht mehr die Nachbarseite ins Bild.\n• Kroatische Übersetzung korrigiert."
+    "bs": "SIGNUM PDF 1.3.1 · build 35\n\n- Opcije dokumenta i podmeniji ostaju otvoreni pri klizanju u oba smjera. Zatvaranje dugmetom, sistemskim povratkom ili dodirom izvan menija.\n- Nova Android ikona.\n- Uključene su izmjene iz 1.3 verzije, s detekcijom rubova uživo, čistim skenovima u boji te unaprijeđenim ekranima Crop i Tools.\n- Obrada u boji čuva veće pečate i otiske u boji.",
+    "en": "SIGNUM PDF 1.3.1 • build 35\n\n- Document options and its submenus stay open while scrolling in either direction. Close, Back and tapping outside still work.\n- Updated Android launcher logo.\n- Colour cleaning preserves prominent coloured stamps and print.\n- Includes the 1.3 scanner and reader updates, with live document detection, clean colour scans and refreshed Crop and Tools screens."
   }
 }
