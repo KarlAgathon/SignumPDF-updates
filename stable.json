@@ -1,16 +1,16 @@
 {
   "channel": "stable",
   "packageName": "io.github.karlagathon.signumpdf",
-  "versionCode": 37,
-  "versionName": "1.3.3",
-  "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.3.3/SIGNUM-PDF-v1.3.3-STABLE.apk",
-  "sha256": "59e19a3ef6ab039a3472a7c5790ada377734ec5b02b230ef597f6ec9ed80a85a",
-  "sizeBytes": 347806855,
+  "versionCode": 38,
+  "versionName": "1.3.4",
+  "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.3.4/SIGNUM-PDF-v1.3.4-STABLE.apk",
+  "sha256": "3a17deab3982a918e391c6e995af4ab07da545af45f7a49890dd4c6c8247373f",
+  "sizeBytes": 347831679,
   "certSha256": "c62672aa3282d152ccdc62426bce3e01822f7ed0a68ce8ee831bf7baf600929b",
   "minSdk": 26,
   "published": "2026-12-09",
   "notes": {
-    "bs": "SIGNUM PDF 1.3.3 · build 37\n\n- Provjera vanjskih rubova prije automatskog rezanja dokumenata i kartica.\n- Prirodnija obrada boja na karticama i filter Document za crno-bijeli štampani tekst.\n- Automatska lampica reaguje na odsjaj, a format skeniranja pri pokretanju je Automatic.\n- Aktivno polje u ličnim podacima ostaje vidljivo iznad tastature.\n- Tiha provjera ažuriranja s oznakom u Settings i pomjeranjem liste do Updates.\n- Back i Close odmah prekidaju snimanje i zatvaraju kameru.",
-    "en": "SIGNUM PDF 1.3.3 • build 37\n\n- Scanner checks for a supported outer boundary before accepting a partial document crop.\n- Card scans retain more natural colours and leave a small margin around the detected edges.\n- Automatic light waits longer on cards and disengages when it detects strong glare.\n- Back and Close exit the camera immediately, including while a capture is pending.\n- The scan format returns to Automatic on a fresh app launch.\n- In My personal data, the focused field remains visible above the keyboard.\n- Updates are checked silently. A red badge highlights Settings, which scrolls to Updates when opened."
+    "bs": "- Precizniji rez skena prema okviru iz kamere i uži rubovi oko kartica.\n- Centar za ažuriranje prikazuje zadnju uspješnu provjeru, preuzimanje i Android potvrdu.\n- Sačuvani potpisi su na vrhu, a debljina poteza prikazuje se uzorkom linije.",
+    "en": "- More consistent scan cropping from the camera outline, with tighter margins around cards.\n- Updated Settings and Updates with the last successful check, download status, and Android confirmation.\n- Saved signatures appear first, and drawing widths show a stroke sample."
   }
 }
