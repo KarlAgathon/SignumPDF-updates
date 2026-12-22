@@ -1,32 +1,32 @@
 {
   "channel": "stable",
   "packageName": "io.github.karlagathon.signumpdf",
-  "versionCode": 142,
-  "versionName": "1.5.5",
-  "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.5.5/SIGNUM-PDF-v1.5.5-STABLE.apk",
-  "sha256": "b9b4907ce97ffa96b84b1f7377c3b0a43c0e5cbfd1d6f907fcdcf089adc6191d",
-  "sizeBytes": 223838638,
+  "versionCode": 143,
+  "versionName": "1.5.6",
+  "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.5.6/SIGNUM-PDF-v1.5.6-STABLE.apk",
+  "sha256": "48b5c6903304fec0c03d27dbb05f7092e46dc2325a7ebd219214030b67b7235b",
+  "sizeBytes": 223912155,
   "certSha256": "c62672aa3282d152ccdc62426bce3e01822f7ed0a68ce8ee831bf7baf600929b",
   "minSdk": 26,
   "published": "2026-12-22",
   "notes": {
-    "bs": "[PROMIJENJENO] Nastavi čitati: Niža kartica, sve u jednom redu.\n[PROMIJENJENO] Favoriti: Veće kocke s pregledom stranice.\n[PROMIJENJENO] Ispod naziva aplikacije: PREMIUM umjesto broja verzije.\n[POPRAVLJENO] Novi favorit: Vidi se odmah.",
-    "en": "[CHANGED] Continue reading: A lower card, all in one line.\n[CHANGED] Favourites: Bigger cards with the page.\n[CHANGED] Below the app name: PREMIUM instead of the version number.\n[FIXED] New favourite: Seen at once."
+    "bs": "[NOVO] Listanje kao knjiga: U čitanju i u Smart Readu.\n[PROMIJENJENO] Čitanje: Samo stranica i tri tačke.\n[NOVO] Boja i font teksta u PDF-u: Za cijeli red ili samo izabrane riječi.\n[NOVO] Boje za označavanje: Gotove boje, vlastita boja i prozirnost.\n[PROMIJENJENO] Traka za označavanje: Pomiče se s bilo kojeg mjesta.\n[PROMIJENJENO] Pretraga: Strelice skaču od mjesta do mjesta.\n[PROMIJENJENO] Sadržaj: Pregledniji, s poglavljem koje čitaš.\n[POPRAVLJENO] Uredi i Prevedi iz Smart Reada: Ponovo se otvaraju.\n[POPRAVLJENO] Tekst u Smart Readu: Bez brojeva stranica usred teksta.",
+    "en": "[NEW] Pages turn like in a book: In Reading and in Smart Read.\n[CHANGED] Reading: Only the page and three dots.\n[NEW] Colour and font of text in a PDF: For a whole line or only chosen words.\n[NEW] Colours for marking: Ready colours, an own colour and opacity.\n[CHANGED] Marking bar: Can be moved by any part of it.\n[CHANGED] Search: Arrows go from place to place.\n[CHANGED] Contents: Clearer, with the chapter you are reading.\n[FIXED] Edit and Translate from Smart Read: They open again.\n[FIXED] Text in Smart Read: No page numbers in the middle of the text."
   },
   "abis": {
     "arm64-v8a": {
-      "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.5.5/SIGNUM-PDF-v1.5.5-STABLE.apk",
-      "sha256": "b9b4907ce97ffa96b84b1f7377c3b0a43c0e5cbfd1d6f907fcdcf089adc6191d",
-      "sizeBytes": 223838638
+      "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.5.6/SIGNUM-PDF-v1.5.6-STABLE.apk",
+      "sha256": "48b5c6903304fec0c03d27dbb05f7092e46dc2325a7ebd219214030b67b7235b",
+      "sizeBytes": 223912155
     },
     "armeabi-v7a": {
-      "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.5.5/SIGNUM-PDF-v1.5.5-STABLE-armeabi-v7a.apk",
-      "sha256": "aa51a82647c53ecfadf347556621c969211f4003a7de830789860cc2cd902994",
-      "sizeBytes": 197459533
+      "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.5.6/SIGNUM-PDF-v1.5.6-STABLE-armeabi-v7a.apk",
+      "sha256": "5c2188655e9997bbb2072ec7092ad70d0f2321f82da0d676bdd6c5dd4872b3e5",
+      "sizeBytes": 197533050
     }
   },
   "details": {
-    "bs": "[PROMIJENJENO] Nastavi čitati\nNaziv dokumenta stoji u jednom redu, a ispod njega su traka napretka i stranica, na primjer „35 od 92“. Dugme za nastavak je manje.\n\n[PROMIJENJENO] Favoriti\nKocke su iste širine kao velika dugmad iznad i popunjene su vrhom prve stranice. Naziv je kratak i čitljiv, a listaju se lijevo i desno.\n\n[PROMIJENJENO] Ispod naziva aplikacije\nBroj verzije je i dalje u Postavkama.\n\n[POPRAVLJENO] Novi favorit\nNovi favorit stoji prvi, a red se vraća na početak. Prije je znao ostati sakriven lijevo.",
-    "en": "[CHANGED] Continue reading\nThe name of the document is in one line, and below it are the progress bar and the page, for example “35 of 92”. The button to continue is smaller.\n\n[CHANGED] Favourites\nThe cards are as wide as the big buttons above and filled with the top of the first page. The name is short and easy to read, and the row scrolls left and right.\n\n[CHANGED] Below the app name\nThe version number is still in Settings.\n\n[FIXED] New favourite\nA new favourite stands first and the row goes back to the start. Before, it could stay hidden at the left."
+    "bs": "[NOVO] Listanje kao knjiga\nPovuci prstom u stranu i list se okreće za prstom. U Smart Readu se tekst i dalje pomiče gore i dolje. Kad je telefon položen, čitanje se pomiče gore i dolje; to se mijenja pod Izgled.\n\n[PROMIJENJENO] Čitanje\nStranica stoji preko cijelog ekrana. Dodir na tri tačke otvara red okruglih ikona koji se lista lijevo i desno.\n\n[NOVO] Boja i font teksta u PDF-u\nPromjena boje čuva ista slova. Font, veličina i podebljano rade i na redovima gdje prije nisu. Sve je u jednoj niskoj traci iznad tastature. Ako novi tekst ne stane u red, to jasno piše.\n\n[NOVO] Boje za označavanje\nMarker, podvlačenje i precrtavanje imaju svoju boju, prozirnost i debljinu i pamte ih. Boja postojeće oznake mijenja se dodirom na nju.\n\n[PROMIJENJENO] Traka za označavanje\nTraka više ne prelazi preko tri tačke, ni otvorena ni sakrivena.\n\n[PROMIJENJENO] Pretraga\nTekst ostaje cijeli, a dodir na broj, na primjer „41 / 43“, otvara popis svih mjesta. Ista pretraga radi u dokumentu, u čitanju i u Smart Readu.\n\n[PROMIJENJENO] Sadržaj\nGore stoji poglavlje i stranica koju čitaš, s klizačem. Ispod su glavna poglavlja, a otvoreno je samo ono u kojem si.\n\n[POPRAVLJENO] Uredi i Prevedi iz Smart Reada\nDodir na Uredi ili Prevedi otvara dokument na stranici koju čitaš.\n\n[POPRAVLJENO] Tekst u Smart Readu\nBrojevi stranica i naslovi koji se ponavljaju na vrhu više ne stoje u tekstu. Mali znakovi upozorenja prikazani su ispravno, uz svoju riječ.",
+    "en": "[NEW] Pages turn like in a book\nSwipe to the side and the page follows your finger. In Smart Read the text still scrolls up and down. With the phone lying down, Reading scrolls up and down; this can be changed under Look.\n\n[CHANGED] Reading\nThe page fills the whole screen. A tap on the three dots opens a row of round icons that scrolls left and right.\n\n[NEW] Colour and font of text in a PDF\nA new colour keeps the same letters. Font, size and bold also work on lines where they did not before. Everything is in one low bar above the keyboard. When the new text does not fit in the line, this is said clearly.\n\n[NEW] Colours for marking\nHighlight, underline and strikethrough each have their own colour, opacity and thickness and remember them. The colour of an existing mark is changed by tapping it.\n\n[CHANGED] Marking bar\nThe bar no longer lies over the three dots, open or hidden.\n\n[CHANGED] Search\nThe text stays whole, and a tap on the number, for example “41 / 43”, opens the list of all places. The same search works in a document, in Reading and in Smart Read.\n\n[CHANGED] Contents\nAt the top are the chapter and page you are reading, with a slider. Below are the main chapters, and only the current one is open.\n\n[FIXED] Edit and Translate from Smart Read\nA tap on Edit or Translate opens the document on the page you are reading.\n\n[FIXED] Text in Smart Read\nPage numbers and headings that repeat at the top no longer stand in the text. Small warning signs are shown correctly, beside their word."
   }
 }
