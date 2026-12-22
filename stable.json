@@ -1,32 +1,32 @@
 {
   "channel": "stable",
   "packageName": "io.github.karlagathon.signumpdf",
-  "versionCode": 138,
-  "versionName": "1.5.1",
-  "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.5.1/SIGNUM-PDF-v1.5.1-STABLE.apk",
-  "sha256": "3275b6e52f1983dd4ee3b8f5c5e3c05f2c86d1cb2386d8203238378ee8cb088a",
-  "sizeBytes": 223712799,
+  "versionCode": 139,
+  "versionName": "1.5.2",
+  "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.5.2/SIGNUM-PDF-v1.5.2-STABLE.apk",
+  "sha256": "c4e1c770fa95228d85f300c974c8037ff51a3b5050ed8d77f196c3ae5ecf709b",
+  "sizeBytes": 223750262,
   "certSha256": "c62672aa3282d152ccdc62426bce3e01822f7ed0a68ce8ee831bf7baf600929b",
   "minSdk": 26,
   "published": "2026-12-22",
   "notes": {
-    "bs": "[PROMIJENJENO] Čitanje na prvom mjestu: samo stranica i tri ikone desno (Bilješke · Čitanje · tri tačke).\n[PROMIJENJENO] Uređivanje ima zlatnu traku s Gotovo; alati lijevo samo za ono što je označeno.\n[NOVO] Bez margina: veći tekst, automatski na položenom telefonu.\n[NOVO] Nastavi čitati i otvaranje tamo gdje si stao.\n[NOVO] Meni čitača: klizač sa slikom stranice, poglavlje, dupli tap na stupac.\n[NOVO] Red za označeni tekst i Izvezi bilješke.\n[PROMIJENJENO] Novi prozor za čekanje.\n[POPRAVLJENO] Smart Read: Nazad uvijek izlazi.",
-    "en": "[CHANGED] Reading first: only the page and three icons on the right (Notes · Reading · three dots).\n[CHANGED] Editing has a gold strip with Done; left tools only for what is selected.\n[NEW] No margins: bigger text, automatic when the phone is sideways.\n[NEW] Continue reading, and documents open where you left them.\n[NEW] Reader menu: slider with page picture, chapter, double tap on a column.\n[NEW] Row for selected text and Export notes.\n[CHANGED] New waiting card.\n[FIXED] Smart Read: Back always leaves."
+    "bs": "[PROMIJENJENO] Novi izgled: Mekša zlatna s početnog ekrana svuda.\n[NOVO] Nastavi čitati: Dugi pritisak ili „Ukloni“ skida dokumente s kartice.\n[POPRAVLJENO] Idi na stranicu: Broj se može obrisati do kraja.\n[PROMIJENJENO] Svojstva oblika: Mali panel, boje u jednom redu.\n[PROMIJENJENO] PIN: Dužina po želji, od 4 cifre; potvrda sa ✓.\n[NOVO] Šifrovanje: Smeće i nesačuvan rad se šifruju.\n[NOVO] Kamera: Naznake za prst, sjenu, pasoš i ličnu kartu.\n[NOVO] Otvaranje: Broj stranica i prva stranica dok se dokument otvara.",
+    "en": "[CHANGED] New design: The soft gold of the home screen everywhere.\n[NEW] Continue reading: Long press or “Remove” takes documents off the card.\n[FIXED] Go to page: The number can be deleted completely.\n[CHANGED] Shape properties: Small panel, colours in one row.\n[CHANGED] PIN: Any length from 4 digits; confirm with ✓.\n[NEW] Encryption: Trash and unsaved work are encrypted.\n[NEW] Camera: Hints for finger, shadow, passport and ID card.\n[NEW] Opening: Page count and first page while a document opens."
   },
   "abis": {
     "arm64-v8a": {
-      "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.5.1/SIGNUM-PDF-v1.5.1-STABLE.apk",
-      "sha256": "3275b6e52f1983dd4ee3b8f5c5e3c05f2c86d1cb2386d8203238378ee8cb088a",
-      "sizeBytes": 223712799
+      "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.5.2/SIGNUM-PDF-v1.5.2-STABLE.apk",
+      "sha256": "c4e1c770fa95228d85f300c974c8037ff51a3b5050ed8d77f196c3ae5ecf709b",
+      "sizeBytes": 223750262
     },
     "armeabi-v7a": {
-      "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.5.1/SIGNUM-PDF-v1.5.1-STABLE-armeabi-v7a.apk",
-      "sha256": "49e5598d0bdd4d892bf7e9a29299af4b71ce20c722e25c99e9bd6d32ab0a5c10",
-      "sizeBytes": 197333695
+      "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.5.2/SIGNUM-PDF-v1.5.2-STABLE-armeabi-v7a.apk",
+      "sha256": "e2984d7dc154d32783c38b48a62525215dab8049fdeede03da0a38d47ee6b512",
+      "sizeBytes": 197371163
     }
   },
   "details": {
-    "bs": "[PROMIJENJENO] Čitanje\nDokument otvoren za čitanje pokazuje samo stranicu i tri ikone desno dole: Moje bilješke, Čitanje i tri tačke. Tri tačke vraćaju gornju i donju traku, a tap na stranicu ih sakrije.\n\n[PROMIJENJENO] Uređivanje\nDok uređuješ, gore je zlatna traka „Uređivanje“ s dugmetom Gotovo. Alati lijevo se pojavljuju samo za ono što je označeno i nikad se ne preklapaju.\n\n[NOVO] Bez margina\nBijeli rub se odreže samo za prikaz, PDF se ne mijenja. Na položenom telefonu se uključuje samo, a tvoj izbor se pamti.\n\n[NOVO] Čitač\nTap na stranicu otvara meni: klizač s malom slikom stranice, poglavlje (ako PDF ima sadržaj), Idi na stranicu, Izgled čitanja, Čitaj naglas, Smart Read, Noć i Moje bilješke. Dupli tap zumira polovinu stranice, korisno za knjige u dva stupca.\n\n[NOVO] Nastavi čitati\nKartica na početnom ekranu sa stranicom i trakom pročitanog; dokument se otvara tamo gdje si stao.\n\n[NOVO] Bilješke\nOznačeni tekst dobija jedan red koji se lista: Istakni, Podvuci, Precrtaj, Bilješka, Kopiraj, Prevedi, Naglas, Štampaj i zlatno Uredi. „Izvezi bilješke“ ih dijeli kao tekst.\n\n[PROMIJENJENO] Čekanje\nJedan miran prozor svugdje, s trakom i Otkaži; bez izmišljenih procenata. Sakriveni OCR je mala ikona dole lijevo.\n\n[POPRAVLJENO] Smart Read\nNazad uvijek izlazi; dok OCR radi, ne pokreće se drugi.",
-    "en": "[CHANGED] Reading\nA document opened to read shows only the page and three icons bottom right: My notes, Reading and three dots. The three dots bring the top and bottom bars back, a tap on the page hides them.\n\n[CHANGED] Editing\nWhile editing there is a gold “Editing” strip with Done. The left tools appear only for what is selected and never overlap.\n\n[NEW] No margins\nThe white border is cut for display only, the PDF is not changed. It turns on by itself when the phone is sideways, and your own choice is remembered.\n\n[NEW] Reader\nA tap on the page opens a menu: slider with a small page picture, chapter (when the PDF has a table of contents), Go to page, Reading layout, Read aloud, Smart Read, Night and My notes. A double tap zooms half of the page, useful for two-column books.\n\n[NEW] Continue reading\nA card on the home screen with the page and a bar of what is read; documents open where you left them.\n\n[NEW] Notes\nSelected text gets one scrolling row: Highlight, Underline, Strikethrough, Note, Copy, Translate, Read aloud, Print and the gold Edit. “Export notes” shares them as text.\n\n[CHANGED] Waiting\nOne calm card everywhere, with a bar and Cancel; no invented percentages. A hidden OCR job is a small icon bottom left.\n\n[FIXED] Smart Read\nBack always leaves; while OCR runs no second one is started."
+    "bs": "[PROMIJENJENO] Novi izgled\nMekša zlatna s početnog ekrana je sada na svim ekranima. Puna zlatna je samo na glavnom dugmetu, a izabrano ima zlatni rub.\n\n[NOVO] Nastavi čitati\nDugi pritisak na karticu otvara meni za uklanjanje, a dugme „Ukloni“ iznad nje listu za izabrane ili sve. Dokumenti ostaju na telefonu, a „Vrati“ poništava.\n\n[POPRAVLJENO] Idi na stranicu\nBroj se može obrisati do kraja, a dodir ga cijeli označi. Na položenom telefonu je sve u jednom redu iznad tastature. „Zadnje čitano“ vraća na stranicu prije skoka.\n\n[PROMIJENJENO] Svojstva oblika\nMali panel na dnu umjesto velikog prozora: stranica ostaje vidljiva, a boje su u jednom redu koji se lista.\n\n[PROMIJENJENO] PIN\nPIN može imati od 4 do 32 cifre i potvrđuje se sa ✓. Postojeći PIN i dalje važi. Čekanje poslije pogrešnog PIN-a više ne zavisi od sata na telefonu.\n\n[NOVO] Šifrovanje\nSmeće je šifrovano na telefonu, i ono što je već u njemu. Nesačuvan rad iz ranijeg korištenja šifruje se pri sljedećem pokretanju. Dok je dokument otvoren, radna kopija ostaje nešifrovana u privatnoj memoriji aplikacije.\n\n[NOVO] Kamera\nUpozorenje kad je prst ili sjena na papiru, zlatna oznaka kad se vide oba donja reda pasoša, te sličica prednje strane i crtež okretanja za ličnu kartu. To je samo prikaz.\n\n[NOVO] Otvaranje\nProzor za čekanje pokaže broj stranica i prvu stranicu čim su poznati.",
+    "en": "[CHANGED] New design\nThe soft gold of the home screen is now on every screen. Full gold is only on the main button; what is chosen has a gold outline.\n\n[NEW] Continue reading\nA long press on the card opens a menu to remove it, and “Remove” above it opens a list for selected or all. Documents stay on the phone, and Undo puts them back.\n\n[FIXED] Go to page\nThe number can be deleted completely, and a tap selects all of it. With the phone sideways everything is in one row above the keyboard. “Last read” returns to the page before the jump.\n\n[CHANGED] Shape properties\nA small panel at the bottom instead of a large window: the page stays visible and the colours are in one scrolling row.\n\n[CHANGED] PIN\nThe PIN can have 4 to 32 digits and is confirmed with ✓. Your existing PIN still works. The wait after a wrong PIN no longer depends on the phone’s clock.\n\n[NEW] Encryption\nThe trash is encrypted on the phone, including what is already in it. Unsaved work from earlier use is encrypted at the next start. While a document is open, its working copy stays unencrypted in the app’s private storage.\n\n[NEW] Camera\nA hint when a finger or shadow is on the page, a gold mark when both bottom passport lines are visible, and a small front picture with a turning card for ID cards. Display only.\n\n[NEW] Opening\nThe waiting card shows the page count and first page as soon as they are known."
   }
 }
