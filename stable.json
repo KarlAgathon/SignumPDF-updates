@@ -1,32 +1,32 @@
 {
   "channel": "stable",
   "packageName": "io.github.karlagathon.signumpdf",
-  "versionCode": 141,
-  "versionName": "1.5.4",
-  "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.5.4/SIGNUM-PDF-v1.5.4-STABLE.apk",
-  "sha256": "7da273688cc27730d92cbc7e1b62b2c4e228e8395eb7818b9c65458ab29920bc",
-  "sizeBytes": 223837719,
+  "versionCode": 142,
+  "versionName": "1.5.5",
+  "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.5.5/SIGNUM-PDF-v1.5.5-STABLE.apk",
+  "sha256": "b9b4907ce97ffa96b84b1f7377c3b0a43c0e5cbfd1d6f907fcdcf089adc6191d",
+  "sizeBytes": 223838638,
   "certSha256": "c62672aa3282d152ccdc62426bce3e01822f7ed0a68ce8ee831bf7baf600929b",
   "minSdk": 26,
   "published": "2026-12-22",
   "notes": {
-    "bs": "[PROMIJENJENO] Smart Read: Samo tekst i tri male tačkice.\n[NOVO] Opcije u jednom redu: Okrugle ikone, lijevo i desno.\n[NOVO] Otvaranje za čitanje: Zlatni prsten s pravim postotkom.\n[NOVO] Označavanje u Smart Readu: Istakni, podvuci, precrtaj, bilješka.\n[NOVO] Traka za označavanje: Pomjera se, prati tekst i može se sakriti.\n[NOVO] Sadržaj: Poglavlja, stranice i preostalo vrijeme.\n[POPRAVLJENO] Ista stranica: Smart Read i dokument su na istom mjestu.\n[POPRAVLJENO] Bez treptanja: Stranica više ne pobijeli poslije oznake.",
-    "en": "[CHANGED] Smart Read: Only the text and three small dots.\n[NEW] Options in one row: Round icons, left and right.\n[NEW] Opening for reading: A gold ring with the real percentage.\n[NEW] Marking in Smart Read: Highlight, underline, strike out, note.\n[NEW] Marking bar: It moves, follows the text and can be hidden.\n[NEW] Contents: Chapters, pages and time left.\n[FIXED] Same page: Smart Read and the document stay together.\n[FIXED] No flashing: The page no longer turns white after a mark."
+    "bs": "[PROMIJENJENO] Nastavi čitati: Niža kartica, sve u jednom redu.\n[PROMIJENJENO] Favoriti: Veće kocke s pregledom stranice.\n[PROMIJENJENO] Ispod naziva aplikacije: PREMIUM umjesto broja verzije.\n[POPRAVLJENO] Novi favorit: Vidi se odmah.",
+    "en": "[CHANGED] Continue reading: A lower card, all in one line.\n[CHANGED] Favourites: Bigger cards with the page.\n[CHANGED] Below the app name: PREMIUM instead of the version number.\n[FIXED] New favourite: Seen at once."
   },
   "abis": {
     "arm64-v8a": {
-      "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.5.4/SIGNUM-PDF-v1.5.4-STABLE.apk",
-      "sha256": "7da273688cc27730d92cbc7e1b62b2c4e228e8395eb7818b9c65458ab29920bc",
-      "sizeBytes": 223837719
+      "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.5.5/SIGNUM-PDF-v1.5.5-STABLE.apk",
+      "sha256": "b9b4907ce97ffa96b84b1f7377c3b0a43c0e5cbfd1d6f907fcdcf089adc6191d",
+      "sizeBytes": 223838638
     },
     "armeabi-v7a": {
-      "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.5.4/SIGNUM-PDF-v1.5.4-STABLE-armeabi-v7a.apk",
-      "sha256": "6360633c125973403138b541c3c5b5ed460fe20501d7b7c6c0e1791cc01a8eba",
-      "sizeBytes": 197458619
+      "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.5.5/SIGNUM-PDF-v1.5.5-STABLE-armeabi-v7a.apk",
+      "sha256": "aa51a82647c53ecfadf347556621c969211f4003a7de830789860cc2cd902994",
+      "sizeBytes": 197459533
     }
   },
   "details": {
-    "bs": "[PROMIJENJENO] Smart Read\nTekst je preko cijelog ekrana, bez sata, baterije i dugmadi telefona. Dodir na tekst sakrije ili vrati tačkice, a tanki zlatni prsten oko njih pokazuje koliko je pročitano.\n\n[NOVO] Opcije u jednom redu\nDodir na tačkice otvara red ikona: Idi na stranicu, Sadržaj, Bilješke, Traži, Naglas, Izgled, Prevedi, Označi, Uredi i Original.\n\n[NOVO] Otvaranje za čitanje\nVidi se koja se stranica priprema i koliko otprilike još traje. Kratki dokumenti se otvaraju odmah.\n\n[NOVO] Označavanje u Smart Readu\nOznake se upisuju u pravi PDF, pa su i u dokumentu i u Mojim bilješkama. Ako se mjesto na stranici ne nađe sigurno, ništa se ne označava.\n\n[NOVO] Traka za označavanje\nRadi u Smart Readu i u dokumentu. Izabrani alat ostaje uključen: povlačenje po redu označava, a gore i dolje lista.\n\n[NOVO] Sadržaj\nU Smart Readu vidiš poglavlja, klizač za stranice i koliko otprilike još ima za čitati.\n\n[POPRAVLJENO] Ista stranica\nSmart Read se otvara na stranici dokumenta, a Nazad vraća na stranicu koju si zadnju čitao.\n\n[POPRAVLJENO] Bez treptanja\nStara slika stranice ostaje dok nova nije gotova. U Smart Readu se više ne vide tanki ostaci slika.",
-    "en": "[CHANGED] Smart Read\nThe text fills the whole screen, without clock, battery and phone buttons. A tap on the text hides or shows the dots, and the thin gold ring around them shows how much is read.\n\n[NEW] Options in one row\nA tap on the dots opens a row of icons: Go to page, Contents, Notes, Search, Aloud, Look, Translate, Mark, Edit and Original.\n\n[NEW] Opening for reading\nYou see which page is being prepared and about how long it still takes. Short documents open at once.\n\n[NEW] Marking in Smart Read\nMarks are written into the real PDF, so they are in the document and in My notes too. When the place is not found on the page for sure, nothing is marked.\n\n[NEW] Marking bar\nIt works in Smart Read and in the document. The chosen tool stays on: drawing along a line marks, up and down scrolls.\n\n[NEW] Contents\nSmart Read shows the chapters, a page slider and about how much is left to read.\n\n[FIXED] Same page\nSmart Read opens on the page of the document, and Back returns to the page you read last.\n\n[FIXED] No flashing\nThe old picture of the page stays until the new one is ready. Smart Read no longer shows thin leftovers of pictures."
+    "bs": "[PROMIJENJENO] Nastavi čitati\nNaziv dokumenta stoji u jednom redu, a ispod njega su traka napretka i stranica, na primjer „35 od 92“. Dugme za nastavak je manje.\n\n[PROMIJENJENO] Favoriti\nKocke su iste širine kao velika dugmad iznad i popunjene su vrhom prve stranice. Naziv je kratak i čitljiv, a listaju se lijevo i desno.\n\n[PROMIJENJENO] Ispod naziva aplikacije\nBroj verzije je i dalje u Postavkama.\n\n[POPRAVLJENO] Novi favorit\nNovi favorit stoji prvi, a red se vraća na početak. Prije je znao ostati sakriven lijevo.",
+    "en": "[CHANGED] Continue reading\nThe name of the document is in one line, and below it are the progress bar and the page, for example “35 of 92”. The button to continue is smaller.\n\n[CHANGED] Favourites\nThe cards are as wide as the big buttons above and filled with the top of the first page. The name is short and easy to read, and the row scrolls left and right.\n\n[CHANGED] Below the app name\nThe version number is still in Settings.\n\n[FIXED] New favourite\nA new favourite stands first and the row goes back to the start. Before, it could stay hidden at the left."
   }
 }
