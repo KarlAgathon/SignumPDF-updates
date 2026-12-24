@@ -1,32 +1,32 @@
 {
   "channel": "stable",
   "packageName": "io.github.karlagathon.signumpdf",
-  "versionCode": 149,
-  "versionName": "1.6.2",
-  "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.6.2/SIGNUM-PDF-v1.6.2-STABLE.apk",
-  "sha256": "6593d58ef06a52cbab52ace77bc906b15d4f914f1af17160c7449fb3d0bc8b47",
-  "sizeBytes": 224533065,
+  "versionCode": 151,
+  "versionName": "1.6.4",
+  "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.6.4/SIGNUM-PDF-v1.6.4-STABLE.apk",
+  "sha256": "504def076a918c3971c15cdee9b5b6e688afcf81df1c6a41778e8a2c20c93d89",
+  "sizeBytes": 224534772,
   "certSha256": "c62672aa3282d152ccdc62426bce3e01822f7ed0a68ce8ee831bf7baf600929b",
   "minSdk": 26,
   "published": "2026-12-24",
   "notes": {
-    "bs": "[POPRAVLJENO] QR kod: Uvijek možeš izaći.\n[POPRAVLJENO] Lupa vidi i tvoj tekst: Upisani tekst, potpis i oznake.\n[PROMIJENJENO] Lupa i pomjeranje stranice: Brz potez pomjera, polako čita.\n[POPRAVLJENO] Potpis na skenu: Ide s prstom, u svom okviru.\n[PROMIJENJENO] Pregled skena: Veća stranica i pravi papir.\n[POPRAVLJENO] Crni ugao na skenu: Mali tamni ugao se očisti.\n[PROMIJENJENO] Linije za poravnanje: Tanke, kratke i samo kad trebaju.\n[PROMIJENJENO] Pitanje prije izlaska: Sačuvaj, Nastavi, Odbaci.\n[PROMIJENJENO] Dijagnostika: Izvještaj je prvi.",
-    "en": "[FIXED] QR code: You can always leave.\n[FIXED] The magnifier sees your text too: Added text, signatures and marks.\n[CHANGED] Magnifier and moving the page: A quick stroke moves, a slow finger reads.\n[FIXED] Signature on a scan: It moves with the finger, in its frame.\n[CHANGED] Scan preview: A larger page and the real paper.\n[FIXED] Dark corner of a scan: A small dark corner is cleaned.\n[CHANGED] Alignment lines: Fine, short and only when needed.\n[CHANGED] The question before leaving: Save, Continue, Discard.\n[CHANGED] Diagnostics: The report comes first."
+    "bs": "[PROMIJENJENO] Lična karta i pasoš: Samo jedan okvir, na samoj kartici, i kad leži ukoso.\n[PROMIJENJENO] Jedna uputa ispod slike: Velika i kratka: stavi, priđi bliže, drži mirno, slikano, okreni.\n[NOVO] Okreni karticu: Kartica na ekranu se okreće. Crtež nestane čim rukom uzmeš karticu.\n[POPRAVLJENO] Sljedeća strana se slika sama: Kamera je više ne miješa s prethodnom.\n[POPRAVLJENO] Siva strana: Strana slikana iz ugla zadržava izabrani filter.\n[POPRAVLJENO] Rubovi stranice: Više nema trake kauča ili stolnjaka oko papira.",
+    "en": "[CHANGED] ID card and passport: One outline only, and it lies on the card itself, also when the card lies askew.\n[CHANGED] One instruction below the picture: Large and short: place, closer, hold still, taken, turn over.\n[NEW] Turn the card over: The card on the screen turns. The drawing is gone as soon as your hand takes the card.\n[FIXED] The next page is taken by itself: The camera no longer takes it for the page before.\n[FIXED] Grey page: A page photographed from the side keeps the chosen filter.\n[FIXED] Edges of a page: No strip of sofa or tablecloth around the paper any more."
   },
   "abis": {
     "arm64-v8a": {
-      "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.6.2/SIGNUM-PDF-v1.6.2-STABLE.apk",
-      "sha256": "6593d58ef06a52cbab52ace77bc906b15d4f914f1af17160c7449fb3d0bc8b47",
-      "sizeBytes": 224533065
+      "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.6.4/SIGNUM-PDF-v1.6.4-STABLE.apk",
+      "sha256": "504def076a918c3971c15cdee9b5b6e688afcf81df1c6a41778e8a2c20c93d89",
+      "sizeBytes": 224534772
     },
     "armeabi-v7a": {
-      "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.6.2/SIGNUM-PDF-v1.6.2-STABLE-armeabi-v7a.apk",
-      "sha256": "614213c7bb949c4cb7ed87b28dd0fdf55f01adae18ddf42f0f0f6b6cd06f262b",
-      "sizeBytes": 198153974
+      "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.6.4/SIGNUM-PDF-v1.6.4-STABLE-armeabi-v7a.apk",
+      "sha256": "728d9519ab086eda6f905626b746e0a1b9952c5f726104133e660d4443ecce0e",
+      "sizeBytes": 198155664
     }
   },
   "details": {
-    "bs": "[POPRAVLJENO] QR kod\nZatvoren kod se više ne čita odmah ponovo. X gore lijevo uvijek zatvara ekran.\n\n[POPRAVLJENO] Lupa vidi i tvoj tekst\nPrije je uvećavala samo papir. Na početku stranice više ne pokazuje rub prethodne.\n\n[PROMIJENJENO] Lupa i pomjeranje stranice\nLupa ostaje upaljena dok stranica klizi. Kad držiš riječ, označava se. Na položenom telefonu vidi se cijeli red.\n\n[POPRAVLJENO] Potpis na skenu\nDodirni mjesto i potpis dođe tu. Dva prsta ili zlatni ugao mijenjaju veličinu. Stranica je veća dok potpisuješ.\n\n[PROMIJENJENO] Pregled skena\nKad biraš A4, A5 ili rub, odmah vidiš kako će stajati u PDF-u.\n\n[POPRAVLJENO] Crni ugao na skenu\nNi male slike stranica više ne pobijele poslije svake promjene.\n\n[PROMIJENJENO] Linije za poravnanje\nU tabeli tekst sam sjedne u ravninu s datumom u tom redu.\n\n[PROMIJENJENO] Pitanje prije izlaska\nIsti jasan izgled za sken i za dokument, svako dugme ima svoju sliku i ime.\n\n[PROMIJENJENO] Dijagnostika\nPošalji, Sačuvaj i ZIP stoje uvijek na vrhu. Ništa se ne šalje samo.",
-    "en": "[FIXED] QR code\nA closed code is no longer read again at once. The X at the top left always closes the screen.\n\n[FIXED] The magnifier sees your text too\nIt used to enlarge only the paper. At the beginning of a page it no longer shows the edge of the page before.\n\n[CHANGED] Magnifier and moving the page\nThe magnifier stays on while the page glides. Hold a word to choose it. On a phone lying down the whole line stays in sight.\n\n[FIXED] Signature on a scan\nTouch a place and the signature goes there. Two fingers or the gold corner change the size. The page is larger while you sign.\n\n[CHANGED] Scan preview\nWhen you choose A4, A5 or a margin you see at once how it will stand in the PDF.\n\n[FIXED] Dark corner of a scan\nThe small page pictures no longer go white after every change either.\n\n[CHANGED] Alignment lines\nIn a table the text settles level with the date in that row.\n\n[CHANGED] The question before leaving\nThe same clear look for a scan and a document, every button with its own picture and name.\n\n[CHANGED] Diagnostics\nSend, Save and ZIP always stand at the top. Nothing is sent by itself."
+    "bs": "[PROMIJENJENO] Lična karta i pasoš\nSamo jedan okvir, na samoj kartici, i kad leži ukoso.\n\n[PROMIJENJENO] Jedna uputa ispod slike\nVelika i kratka: stavi, priđi bliže, drži mirno, slikano, okreni.\n\n[NOVO] Okreni karticu\nKartica na ekranu se okreće. Crtež nestane čim rukom uzmeš karticu.\n\n[POPRAVLJENO] Sljedeća strana se slika sama\nKamera je više ne miješa s prethodnom.\n\n[POPRAVLJENO] Siva strana\nStrana slikana iz ugla zadržava izabrani filter.\n\n[POPRAVLJENO] Rubovi stranice\nViše nema trake kauča ili stolnjaka oko papira.",
+    "en": "[CHANGED] ID card and passport\nOne outline only, and it lies on the card itself, also when the card lies askew.\n\n[CHANGED] One instruction below the picture\nLarge and short: place, closer, hold still, taken, turn over.\n\n[NEW] Turn the card over\nThe card on the screen turns. The drawing is gone as soon as your hand takes the card.\n\n[FIXED] The next page is taken by itself\nThe camera no longer takes it for the page before.\n\n[FIXED] Grey page\nA page photographed from the side keeps the chosen filter.\n\n[FIXED] Edges of a page\nNo strip of sofa or tablecloth around the paper any more."
   }
 }
