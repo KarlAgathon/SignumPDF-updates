@@ -1,32 +1,32 @@
 {
   "channel": "stable",
   "packageName": "io.github.karlagathon.signumpdf",
-  "versionCode": 155,
-  "versionName": "1.6.8",
-  "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.6.8/SIGNUM-PDF-v1.6.8-STABLE.apk",
-  "sha256": "0dd38649e244dc838c6d2fc3e737c57458562964d588a628be3da82410eb85bf",
-  "sizeBytes": 224590561,
+  "versionCode": 156,
+  "versionName": "1.6.9",
+  "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.6.9/SIGNUM-PDF-v1.6.9-STABLE.apk",
+  "sha256": "ac41ca8c19ac10a1ef29c1c248b32d19477e5f4fb9cb0e13cbccaa17bc8df42c",
+  "sizeBytes": 224646601,
   "certSha256": "c62672aa3282d152ccdc62426bce3e01822f7ed0a68ce8ee831bf7baf600929b",
   "minSdk": 26,
   "published": "2026-12-25",
   "notes": {
-    "bs": "[NOVO] Čitanje: Drži riječ da označiš tekst, povuci zlatne krajeve: Kopiraj, Označi, Lupa ili Uredi.\n[NOVO] Lupa: U čitanju i Smart Read je i pod More. Kad je zatvoriš, vraćaš se na čitanje.\n[NOVO] Smart Read: Označeni tekst nudi i Lupu i Uredi.\n[NOVO] Lupa s rečenicom: Prevuci preko riječi, zatim Kopiraj ili Uredi.",
-    "en": "[NEW] Reading: Hold a word to choose text, pull the gold ends: Copy, Highlight, Magnifier or Edit.\n[NEW] Magnifier: In Reading and Smart Read it is behind More as well. Closing it leads back to reading.\n[NEW] Smart Read: Chosen text also offers Magnifier and Edit.\n[NEW] Magnifier with the sentence: Draw over the words, then Copy or Edit."
+    "bs": "[NOVO] Svi alati: Grupe su uredni uski redovi, bez brojeva.\n[NOVO] Meni dokumenta: Četiri brza dugmeta na vrhu, a ostalo u šest obojenih grupa.\n[NOVO] Poredaj: Sam biraš do 4 ikone na donjoj traci, ostale su pod Više.\n[POPRAVLJENO] Pregled skena: Stranica se više ne smanjuje kad otvoriš Filter.\n[NOVO] Dijagnostika: Grafikoni memorije i procesora, podaci o skeniranju, toplota, baterija i prostor. Sve ostaje na telefonu.",
+    "en": "[NEW] All tools: The groups are tidy slim rows, without numbers.\n[NEW] Document menu: Four quick buttons on top, the rest in six coloured groups.\n[NEW] Reorder: Choose up to 4 icons for the bottom bar, the others are under More.\n[FIXED] Scan preview: The page no longer shrinks when you open Filter.\n[NEW] Diagnostics: Charts for memory and processor, scan figures, heat, battery and storage. Everything stays on the phone."
   },
   "abis": {
     "arm64-v8a": {
-      "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.6.8/SIGNUM-PDF-v1.6.8-STABLE.apk",
-      "sha256": "0dd38649e244dc838c6d2fc3e737c57458562964d588a628be3da82410eb85bf",
-      "sizeBytes": 224590561
+      "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.6.9/SIGNUM-PDF-v1.6.9-STABLE.apk",
+      "sha256": "ac41ca8c19ac10a1ef29c1c248b32d19477e5f4fb9cb0e13cbccaa17bc8df42c",
+      "sizeBytes": 224646601
     },
     "armeabi-v7a": {
-      "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.6.8/SIGNUM-PDF-v1.6.8-STABLE-armeabi-v7a.apk",
-      "sha256": "eb066e02389daaad5241c4e31ffb693cfc37ecaaf0406385e34d9f17c4e0e68c",
-      "sizeBytes": 198211462
+      "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.6.9/SIGNUM-PDF-v1.6.9-STABLE-armeabi-v7a.apk",
+      "sha256": "af90a2ca406922a032bc9a0b10cd23b55b17444b4866ce1b090e8f3cfdd8d3de",
+      "sizeBytes": 198267501
     }
   },
   "details": {
-    "bs": "[NOVO] Čitanje\nDrži riječ da označiš tekst, povuci zlatne krajeve: Kopiraj, Označi, Lupa ili Uredi.\n\n[NOVO] Lupa\nU čitanju i Smart Read je i pod More. Kad je zatvoriš, vraćaš se na čitanje.\n\n[NOVO] Smart Read\nOznačeni tekst nudi i Lupu i Uredi.\n\n[NOVO] Lupa s rečenicom\nPrevuci preko riječi, zatim Kopiraj ili Uredi.",
-    "en": "[NEW] Reading\nHold a word to choose text, pull the gold ends: Copy, Highlight, Magnifier or Edit.\n\n[NEW] Magnifier\nIn Reading and Smart Read it is behind More as well. Closing it leads back to reading.\n\n[NEW] Smart Read\nChosen text also offers Magnifier and Edit.\n\n[NEW] Magnifier with the sentence\nDraw over the words, then Copy or Edit."
+    "bs": "[NOVO] Svi alati\nGrupe su uredni uski redovi, bez brojeva.\n\n[NOVO] Meni dokumenta\nČetiri brza dugmeta na vrhu, a ostalo u šest obojenih grupa.\n\n[NOVO] Poredaj\nSam biraš do 4 ikone na donjoj traci, ostale su pod Više.\n\n[POPRAVLJENO] Pregled skena\nStranica se više ne smanjuje kad otvoriš Filter.\n\n[NOVO] Dijagnostika\nGrafikoni memorije i procesora, podaci o skeniranju, toplota, baterija i prostor. Sve ostaje na telefonu.",
+    "en": "[NEW] All tools\nThe groups are tidy slim rows, without numbers.\n\n[NEW] Document menu\nFour quick buttons on top, the rest in six coloured groups.\n\n[NEW] Reorder\nChoose up to 4 icons for the bottom bar, the others are under More.\n\n[FIXED] Scan preview\nThe page no longer shrinks when you open Filter.\n\n[NEW] Diagnostics\nCharts for memory and processor, scan figures, heat, battery and storage. Everything stays on the phone."
   }
 }
