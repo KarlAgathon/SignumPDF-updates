@@ -1,32 +1,32 @@
 {
   "channel": "stable",
   "packageName": "io.github.karlagathon.signumpdf",
-  "versionCode": 154,
-  "versionName": "1.6.7",
-  "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.6.7/SIGNUM-PDF-v1.6.7-STABLE.apk",
-  "sha256": "0e94a6002b48afcb7b3833e7781deb348a8bacb7354901fa97d7cc4c45f412b9",
-  "sizeBytes": 224574189,
+  "versionCode": 155,
+  "versionName": "1.6.8",
+  "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.6.8/SIGNUM-PDF-v1.6.8-STABLE.apk",
+  "sha256": "0dd38649e244dc838c6d2fc3e737c57458562964d588a628be3da82410eb85bf",
+  "sizeBytes": 224590561,
   "certSha256": "c62672aa3282d152ccdc62426bce3e01822f7ed0a68ce8ee831bf7baf600929b",
   "minSdk": 26,
   "published": "2026-12-25",
   "notes": {
-    "bs": "[PROMIJENJENO] Spremanje odmah: Ime, lokacija, Share i Save, bez pitanja o drugom dokumentu.\n[PROMIJENJENO] Poslije spremanja: Saved, zatim Share ili Done.\n[PROMIJENJENO] Dodaj u dokument: Sada je iza ikone gore desno.\n[POPRAVLJENO] Kucanje imena: Ime i dugmad ostaju iznad tastature.\n[PROMIJENJENO] Meniji: Jedna uredna mreža na dnu, široka samo koliko i ikone.\n[PROMIJENJENO] Četiri ili osam alata: Uspravno četiri i More, položeno osam i More.\n[PROMIJENJENO] Držanje dugmeta: Kaže šta radi; brisanje je crveno.\n[PROMIJENJENO] Pomjeranje: Veći joystick.\n[PROMIJENJENO] Idi na stranicu: Položeno je prozor u sredini sa stranicom i klizačem.",
-    "en": "[CHANGED] Save at once: Name, location, Share and Save, with no question about another document.\n[CHANGED] After saving: Saved, then Share or Done.\n[CHANGED] Add to a document: Now behind the sign at the top.\n[FIXED] Typing the name: Name and buttons stay above the keyboard.\n[CHANGED] Menus: One tidy grid at the bottom, only as wide as its icons.\n[CHANGED] Four or eight tools: Upright four and More, lying down eight and More.\n[CHANGED] Holding a button: It says what it does; removing is red.\n[CHANGED] Moving a thing: A larger joystick.\n[CHANGED] Go to page: Lying down it is a window in the middle with the page and the slider."
+    "bs": "[NOVO] Čitanje: Drži riječ da označiš tekst, povuci zlatne krajeve: Kopiraj, Označi, Lupa ili Uredi.\n[NOVO] Lupa: U čitanju i Smart Read je i pod More. Kad je zatvoriš, vraćaš se na čitanje.\n[NOVO] Smart Read: Označeni tekst nudi i Lupu i Uredi.\n[NOVO] Lupa s rečenicom: Prevuci preko riječi, zatim Kopiraj ili Uredi.",
+    "en": "[NEW] Reading: Hold a word to choose text, pull the gold ends: Copy, Highlight, Magnifier or Edit.\n[NEW] Magnifier: In Reading and Smart Read it is behind More as well. Closing it leads back to reading.\n[NEW] Smart Read: Chosen text also offers Magnifier and Edit.\n[NEW] Magnifier with the sentence: Draw over the words, then Copy or Edit."
   },
   "abis": {
     "arm64-v8a": {
-      "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.6.7/SIGNUM-PDF-v1.6.7-STABLE.apk",
-      "sha256": "0e94a6002b48afcb7b3833e7781deb348a8bacb7354901fa97d7cc4c45f412b9",
-      "sizeBytes": 224574189
+      "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.6.8/SIGNUM-PDF-v1.6.8-STABLE.apk",
+      "sha256": "0dd38649e244dc838c6d2fc3e737c57458562964d588a628be3da82410eb85bf",
+      "sizeBytes": 224590561
     },
     "armeabi-v7a": {
-      "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.6.7/SIGNUM-PDF-v1.6.7-STABLE-armeabi-v7a.apk",
-      "sha256": "7f722045a89160ad4d7acc4ee7976908f37330f26dc36602184a6783aa82b98f",
-      "sizeBytes": 198195090
+      "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.6.8/SIGNUM-PDF-v1.6.8-STABLE-armeabi-v7a.apk",
+      "sha256": "eb066e02389daaad5241c4e31ffb693cfc37ecaaf0406385e34d9f17c4e0e68c",
+      "sizeBytes": 198211462
     }
   },
   "details": {
-    "bs": "[PROMIJENJENO] Spremanje odmah\nIme, lokacija, Share i Save, bez pitanja o drugom dokumentu.\n\n[PROMIJENJENO] Poslije spremanja\nSaved, zatim Share ili Done.\n\n[PROMIJENJENO] Dodaj u dokument\nSada je iza ikone gore desno.\n\n[POPRAVLJENO] Kucanje imena\nIme i dugmad ostaju iznad tastature.\n\n[PROMIJENJENO] Meniji\nJedna uredna mreža na dnu, široka samo koliko i ikone.\n\n[PROMIJENJENO] Četiri ili osam alata\nUspravno četiri i More, položeno osam i More.\n\n[PROMIJENJENO] Držanje dugmeta\nKaže šta radi; brisanje je crveno.\n\n[PROMIJENJENO] Pomjeranje\nVeći joystick.\n\n[PROMIJENJENO] Idi na stranicu\nPoloženo je prozor u sredini sa stranicom i klizačem.",
-    "en": "[CHANGED] Save at once\nName, location, Share and Save, with no question about another document.\n\n[CHANGED] After saving\nSaved, then Share or Done.\n\n[CHANGED] Add to a document\nNow behind the sign at the top.\n\n[FIXED] Typing the name\nName and buttons stay above the keyboard.\n\n[CHANGED] Menus\nOne tidy grid at the bottom, only as wide as its icons.\n\n[CHANGED] Four or eight tools\nUpright four and More, lying down eight and More.\n\n[CHANGED] Holding a button\nIt says what it does; removing is red.\n\n[CHANGED] Moving a thing\nA larger joystick.\n\n[CHANGED] Go to page\nLying down it is a window in the middle with the page and the slider."
+    "bs": "[NOVO] Čitanje\nDrži riječ da označiš tekst, povuci zlatne krajeve: Kopiraj, Označi, Lupa ili Uredi.\n\n[NOVO] Lupa\nU čitanju i Smart Read je i pod More. Kad je zatvoriš, vraćaš se na čitanje.\n\n[NOVO] Smart Read\nOznačeni tekst nudi i Lupu i Uredi.\n\n[NOVO] Lupa s rečenicom\nPrevuci preko riječi, zatim Kopiraj ili Uredi.",
+    "en": "[NEW] Reading\nHold a word to choose text, pull the gold ends: Copy, Highlight, Magnifier or Edit.\n\n[NEW] Magnifier\nIn Reading and Smart Read it is behind More as well. Closing it leads back to reading.\n\n[NEW] Smart Read\nChosen text also offers Magnifier and Edit.\n\n[NEW] Magnifier with the sentence\nDraw over the words, then Copy or Edit."
   }
 }
