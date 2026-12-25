@@ -1,32 +1,32 @@
 {
   "channel": "stable",
   "packageName": "io.github.karlagathon.signumpdf",
-  "versionCode": 151,
-  "versionName": "1.6.4",
-  "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.6.4/SIGNUM-PDF-v1.6.4-STABLE.apk",
-  "sha256": "504def076a918c3971c15cdee9b5b6e688afcf81df1c6a41778e8a2c20c93d89",
-  "sizeBytes": 224534772,
+  "versionCode": 153,
+  "versionName": "1.6.6",
+  "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.6.6/SIGNUM-PDF-v1.6.6-STABLE.apk",
+  "sha256": "96a87a2503314d20bced923a2036abe4666a47e6915c9c375aef9d0abc55aa59",
+  "sizeBytes": 224573009,
   "certSha256": "c62672aa3282d152ccdc62426bce3e01822f7ed0a68ce8ee831bf7baf600929b",
   "minSdk": 26,
-  "published": "2026-12-24",
+  "published": "2026-12-25",
   "notes": {
-    "bs": "[PROMIJENJENO] Lična karta i pasoš: Samo jedan okvir, na samoj kartici, i kad leži ukoso.\n[PROMIJENJENO] Jedna uputa ispod slike: Velika i kratka: stavi, priđi bliže, drži mirno, slikano, okreni.\n[NOVO] Okreni karticu: Kartica na ekranu se okreće. Crtež nestane čim rukom uzmeš karticu.\n[POPRAVLJENO] Sljedeća strana se slika sama: Kamera je više ne miješa s prethodnom.\n[POPRAVLJENO] Siva strana: Strana slikana iz ugla zadržava izabrani filter.\n[POPRAVLJENO] Rubovi stranice: Više nema trake kauča ili stolnjaka oko papira.",
-    "en": "[CHANGED] ID card and passport: One outline only, and it lies on the card itself, also when the card lies askew.\n[CHANGED] One instruction below the picture: Large and short: place, closer, hold still, taken, turn over.\n[NEW] Turn the card over: The card on the screen turns. The drawing is gone as soon as your hand takes the card.\n[FIXED] The next page is taken by itself: The camera no longer takes it for the page before.\n[FIXED] Grey page: A page photographed from the side keeps the chosen filter.\n[FIXED] Edges of a page: No strip of sofa or tablecloth around the paper any more."
+    "bs": "[PROMIJENJENO] Meniji: Jedna uredna mreža na dnu, široka samo koliko i ikone.\n[PROMIJENJENO] Četiri ili osam alata: Uspravno četiri i More, položeno osam i More.\n[PROMIJENJENO] Držanje dugmeta: Kaže šta radi; brisanje je crveno.\n[PROMIJENJENO] Pomjeranje: Veći joystick.\n[PROMIJENJENO] Idi na stranicu: Položeno je prozor u sredini sa stranicom i klizačem.\n[NOVO] Spremanje poslije skeniranja: Ime, lokacija, Share i Save na jednom ekranu.",
+    "en": "[CHANGED] Menus: One tidy grid at the bottom, only as wide as its icons.\n[CHANGED] Four or eight tools: Upright four and More, lying down eight and More.\n[CHANGED] Holding a button: It says what it does; removing is red.\n[CHANGED] Moving a thing: A larger joystick.\n[CHANGED] Go to page: Lying down it is a window in the middle with the page and the slider.\n[NEW] Save after scanning: Name, location, Share and Save on one screen."
   },
   "abis": {
     "arm64-v8a": {
-      "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.6.4/SIGNUM-PDF-v1.6.4-STABLE.apk",
-      "sha256": "504def076a918c3971c15cdee9b5b6e688afcf81df1c6a41778e8a2c20c93d89",
-      "sizeBytes": 224534772
+      "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.6.6/SIGNUM-PDF-v1.6.6-STABLE.apk",
+      "sha256": "96a87a2503314d20bced923a2036abe4666a47e6915c9c375aef9d0abc55aa59",
+      "sizeBytes": 224573009
     },
     "armeabi-v7a": {
-      "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.6.4/SIGNUM-PDF-v1.6.4-STABLE-armeabi-v7a.apk",
-      "sha256": "728d9519ab086eda6f905626b746e0a1b9952c5f726104133e660d4443ecce0e",
-      "sizeBytes": 198155664
+      "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.6.6/SIGNUM-PDF-v1.6.6-STABLE-armeabi-v7a.apk",
+      "sha256": "f0aa65ef78d0b90d77fde12d23f013b69aa6a4d7fcb163843d39f107e6ed4bc7",
+      "sizeBytes": 198193907
     }
   },
   "details": {
-    "bs": "[PROMIJENJENO] Lična karta i pasoš\nSamo jedan okvir, na samoj kartici, i kad leži ukoso.\n\n[PROMIJENJENO] Jedna uputa ispod slike\nVelika i kratka: stavi, priđi bliže, drži mirno, slikano, okreni.\n\n[NOVO] Okreni karticu\nKartica na ekranu se okreće. Crtež nestane čim rukom uzmeš karticu.\n\n[POPRAVLJENO] Sljedeća strana se slika sama\nKamera je više ne miješa s prethodnom.\n\n[POPRAVLJENO] Siva strana\nStrana slikana iz ugla zadržava izabrani filter.\n\n[POPRAVLJENO] Rubovi stranice\nViše nema trake kauča ili stolnjaka oko papira.",
-    "en": "[CHANGED] ID card and passport\nOne outline only, and it lies on the card itself, also when the card lies askew.\n\n[CHANGED] One instruction below the picture\nLarge and short: place, closer, hold still, taken, turn over.\n\n[NEW] Turn the card over\nThe card on the screen turns. The drawing is gone as soon as your hand takes the card.\n\n[FIXED] The next page is taken by itself\nThe camera no longer takes it for the page before.\n\n[FIXED] Grey page\nA page photographed from the side keeps the chosen filter.\n\n[FIXED] Edges of a page\nNo strip of sofa or tablecloth around the paper any more."
+    "bs": "[PROMIJENJENO] Meniji\nJedna uredna mreža na dnu, široka samo koliko i ikone.\n\n[PROMIJENJENO] Četiri ili osam alata\nUspravno četiri i More, položeno osam i More.\n\n[PROMIJENJENO] Držanje dugmeta\nKaže šta radi; brisanje je crveno.\n\n[PROMIJENJENO] Pomjeranje\nVeći joystick.\n\n[PROMIJENJENO] Idi na stranicu\nPoloženo je prozor u sredini sa stranicom i klizačem.\n\n[NOVO] Spremanje poslije skeniranja\nIme, lokacija, Share i Save na jednom ekranu.",
+    "en": "[CHANGED] Menus\nOne tidy grid at the bottom, only as wide as its icons.\n\n[CHANGED] Four or eight tools\nUpright four and More, lying down eight and More.\n\n[CHANGED] Holding a button\nIt says what it does; removing is red.\n\n[CHANGED] Moving a thing\nA larger joystick.\n\n[CHANGED] Go to page\nLying down it is a window in the middle with the page and the slider.\n\n[NEW] Save after scanning\nName, location, Share and Save on one screen."
   }
 }
