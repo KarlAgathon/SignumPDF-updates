@@ -1,32 +1,32 @@
 {
   "channel": "stable",
   "packageName": "io.github.karlagathon.signumpdf",
-  "versionCode": 159,
-  "versionName": "1.7.2",
-  "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.7.2/SIGNUM-PDF-v1.7.2-STABLE.apk",
-  "sha256": "c5a7e09eb5081ac7ebfb1cdeb3476c9331e8b6179bd99a5a1030360d0b9426c9",
-  "sizeBytes": 224662217,
+  "versionCode": 162,
+  "versionName": "1.7.5",
+  "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.7.5/SIGNUM-PDF-v1.7.5-STABLE.apk",
+  "sha256": "abf4a2e56215bdf0c31e1804205939a8832e919681c2ee593c409ac920df778e",
+  "sizeBytes": 267140260,
   "certSha256": "c62672aa3282d152ccdc62426bce3e01822f7ed0a68ce8ee831bf7baf600929b",
   "minSdk": 26,
-  "published": "2026-12-25",
+  "published": "2026-12-26",
   "notes": {
-    "bs": "[PROMIJENJENO] Postavke i Svi alati: Velike pločice jednake veličine, sa većim slikama i slovima koja se prilagođavaju ekranu. Lista staje uvijek na cijelim pločicama.\n[PROMIJENJENO] Izgled postavki: Crne pločice sa zlatnim rubom i zlatnim krugom oko slike.\n[POPRAVLJENO] Postavke: Aplikacija se mogla sama zatvoriti dok se provjerava ili preuzima ažuriranje.\n[POPRAVLJENO] Čitanje i uređivanje: Traka za označavanje više ne prekriva dugme menija. Pomjeri je opet ponuđeno za izabrani tekst. Gotovo ostaje na svom mjestu, a Nazad prvo zatvara Više.",
-    "en": "[CHANGED] Settings and All tools: Big tiles of one size, with larger pictures and writing that adapt to the screen. Scrolling stops on whole tiles only.\n[CHANGED] Look of Settings: Black tiles with a gold rim and gold rings around the pictures.\n[FIXED] Settings: The app could close by itself while an update was being checked or downloaded.\n[FIXED] Reading and editing: The marking bar no longer covers the menu button. Move is offered again for chosen text. Done stays in its place and Back closes More first."
+    "bs": "[NOVO] Signum D (probni filter): Za dokumente na papiru: čisti papir u bijelo, i nabore i blage sjene. Prije uključivanja pita, a ako zakaže, sam se isključi.\n[NOVO] Poravnaj: Pod Više ispravlja savijen ili presavijen list. Original i poravnato se mogu uporediti. Ne koristi se za ličnu kartu i pasoš.\n[PROMIJENJENO] Lična karta i pasoš: Pregledniji okvir ispod slike i mirniji prikaz okretanja kartice.\n[NOVO] Dijagnostika: Dugme Sample pod Više pakuje jednu stranicu za popravku; sami birate kome ide.\n[POPRAVLJENO] Skeniranje: Filter Whiteboard više ne kida tanka slova, a tamne i obojene trake uz rub više ne blijede.\n[POPRAVLJENO] Lupa i meniji: Označene riječi ostaju označene, Uredi uzima sve označeno, a meniji pokazuju samo cijele redove.",
+    "en": "[NEW] Signum D (experimental filter): For paper documents: makes paper white, creases and soft shadows included. It asks before it is switched on and switches itself off after a failure.\n[NEW] Flatten: Under More it lays a bent or folded page flat. Original and Flat can be compared. Not used for ID cards and passports.\n[CHANGED] ID card and passport: A clearer panel below the picture and a calmer turning card.\n[NEW] Diagnostics: Sample under More packs one page for repair; you choose where it is sent.\n[FIXED] Scanning: Whiteboard no longer breaks thin print, and dark or coloured bands along an edge are no longer washed out.\n[FIXED] Magnifier and menus: Marked words stay marked, Edit takes everything marked, and menus show whole rows only."
   },
   "abis": {
     "arm64-v8a": {
-      "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.7.2/SIGNUM-PDF-v1.7.2-STABLE.apk",
-      "sha256": "c5a7e09eb5081ac7ebfb1cdeb3476c9331e8b6179bd99a5a1030360d0b9426c9",
-      "sizeBytes": 224662217
+      "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.7.5/SIGNUM-PDF-v1.7.5-STABLE.apk",
+      "sha256": "abf4a2e56215bdf0c31e1804205939a8832e919681c2ee593c409ac920df778e",
+      "sizeBytes": 267140260
     },
     "armeabi-v7a": {
-      "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.7.2/SIGNUM-PDF-v1.7.2-STABLE-armeabi-v7a.apk",
-      "sha256": "4dc347a9792d145e6c030ef8962323993f4c5beae823fd7c781a176a62dabf78",
-      "sizeBytes": 198283114
+      "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.7.5/SIGNUM-PDF-v1.7.5-STABLE-armeabi-v7a.apk",
+      "sha256": "4752461e7c7b3d72a063ec0f3d347766ef0713ad6910b967568eaa80f85877d3",
+      "sizeBytes": 240761178
     }
   },
   "details": {
-    "bs": "[PROMIJENJENO] Postavke i Svi alati\nVelike pločice jednake veličine, sa većim slikama i slovima koja se prilagođavaju ekranu. Lista staje uvijek na cijelim pločicama.\n\n[PROMIJENJENO] Izgled postavki\nCrne pločice sa zlatnim rubom i zlatnim krugom oko slike.\n\n[POPRAVLJENO] Postavke\nAplikacija se mogla sama zatvoriti dok se provjerava ili preuzima ažuriranje.\n\n[POPRAVLJENO] Čitanje i uređivanje\nTraka za označavanje više ne prekriva dugme menija. Pomjeri je opet ponuđeno za izabrani tekst. Gotovo ostaje na svom mjestu, a Nazad prvo zatvara Više.",
-    "en": "[CHANGED] Settings and All tools\nBig tiles of one size, with larger pictures and writing that adapt to the screen. Scrolling stops on whole tiles only.\n\n[CHANGED] Look of Settings\nBlack tiles with a gold rim and gold rings around the pictures.\n\n[FIXED] Settings\nThe app could close by itself while an update was being checked or downloaded.\n\n[FIXED] Reading and editing\nThe marking bar no longer covers the menu button. Move is offered again for chosen text. Done stays in its place and Back closes More first."
+    "bs": "[NOVO] Signum D (probni filter)\nZa dokumente na papiru: čisti papir u bijelo, i nabore i blage sjene. Prije uključivanja pita, a ako zakaže, sam se isključi.\n\n[NOVO] Poravnaj\nPod Više ispravlja savijen ili presavijen list. Original i poravnato se mogu uporediti. Ne koristi se za ličnu kartu i pasoš.\n\n[PROMIJENJENO] Lična karta i pasoš\nPregledniji okvir ispod slike i mirniji prikaz okretanja kartice.\n\n[NOVO] Dijagnostika\nDugme Sample pod Više pakuje jednu stranicu za popravku; sami birate kome ide.\n\n[POPRAVLJENO] Skeniranje\nFilter Whiteboard više ne kida tanka slova, a tamne i obojene trake uz rub više ne blijede.\n\n[POPRAVLJENO] Lupa i meniji\nOznačene riječi ostaju označene, Uredi uzima sve označeno, a meniji pokazuju samo cijele redove.",
+    "en": "[NEW] Signum D (experimental filter)\nFor paper documents: makes paper white, creases and soft shadows included. It asks before it is switched on and switches itself off after a failure.\n\n[NEW] Flatten\nUnder More it lays a bent or folded page flat. Original and Flat can be compared. Not used for ID cards and passports.\n\n[CHANGED] ID card and passport\nA clearer panel below the picture and a calmer turning card.\n\n[NEW] Diagnostics\nSample under More packs one page for repair; you choose where it is sent.\n\n[FIXED] Scanning\nWhiteboard no longer breaks thin print, and dark or coloured bands along an edge are no longer washed out.\n\n[FIXED] Magnifier and menus\nMarked words stay marked, Edit takes everything marked, and menus show whole rows only."
   }
 }
