@@ -1,33 +1,33 @@
 {
   "channel": "stable",
   "packageName": "io.github.karlagathon.signumpdf",
-  "versionCode": 175,
-  "versionName": "1.8.0",
-  "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.8.0/SIGNUM-PDF-v1.8.0-STABLE.apk",
-  "sha256": "953d2b498848aed3ecf354404c3fd3dc7c5a1084e0103f8f3684b80d974ff6d5",
-  "sizeBytes": 267455979,
+  "versionCode": 176,
+  "versionName": "1.8.1",
+  "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.8.1/SIGNUM-PDF-v1.8.1-STABLE.apk",
+  "sha256": "d000b195ba78d8610a46b3feceb2532f63b518d9b3895ce6b587bcd5662d0ddc",
+  "sizeBytes": 267476932,
   "certSha256": "c62672aa3282d152ccdc62426bce3e01822f7ed0a68ce8ee831bf7baf600929b",
   "minSdk": 26,
   "published": "2026-12-27",
   "notes": {
-    "bs": "[NOVO] Četiri ikone lijevo: Dodaj, Tekst, Oblici i Pomjeri su uvijek tu, kod čitanja i kod uređivanja. Kanta se pojavi kad nešto izaberete.\n[PROMIJENJENO] Novi meniji: Niski, u dvije trake, pa dokument ostaje vidljiv. Pomjerate ih gdje želite i sklonite dugmetom Sakrij.\n[PROMIJENJENO] Čuvanje: Signum uvijek prvo pita: kopija, preko originala, drugi format ili zaključano.\n[NOVO] Pretraga: Na početnoj nađe svaki alat i sve PDF dokumente na telefonu po imenu.\n[NOVO] Označavanje: Uz izabrane riječi odmah stoje Istakni, Podvuci, Precrtaj, Bilješka i Kopiraj.\n[ISPRAVLJENO] Ažuriranje: Pitanje Androida se pokaže jednom, a dijagnostika zapiše razlog ako nešto ne uspije.",
-    "en": "[NEW] Four icons on the left: Insert, Text, Shapes and Move are always there, while reading and while editing. The bin comes when something is chosen.\n[CHANGED] New menus: Low, two rows at a time, so the document stays in view. Drag them where you like and put them away with Hide.\n[CHANGED] Saving: Signum always asks first: a copy, over the original, another format or locked.\n[NEW] Search: On the first screen it finds every tool and all PDFs on the phone by name.\n[NEW] Marking: Highlight, Underline, Strike, Note and Copy stand right beside the chosen words.\n[FIXED] Update: Android asks only once, and diagnostics note the reason if something does not work."
+    "bs": "[NOVO] SD3 za dokumente: Papir ispadne čist i kad leži na šarenom stolnjaku: uska traka podloge uz ivicu, zrnca i plavkast ton nestaju. SD3 je sada početni filter; vaš drugi izbor ostaje.\n[ISPRAVLJENO] Slikanje papira: Kamera slika tek kad okvir miruje, ne u trenutku kad skoči na podlogu.\n[NOVO] Naljepnice i računi: Dugi i uski papiri se sada slikaju sami.\n[NOVO] Meni Brzina: Na jednom mjestu birate koliko brzo se slika i koliko dugo slika ostaje poslije.\n[PROMIJENJENO] Ručno izrezivanje: Uglovi su prozirni, a lupa iznad prsta pokazuje uvećano mjesto.\n[PROMIJENJENO] Vizitke i dijagnostika: Vizitke počinju s filterom Auto. Dijagnostika je od početka na najdetaljnijem nivou, ostaje samo na telefonu i može se isključiti.",
+    "en": "[NEW] SD3 for documents: Paper comes out clean even on a patterned table cloth: a narrow strip of the ground at the edge, grain and a blue cast go away. SD3 is now the starting filter; another choice of yours stays.\n[FIXED] Taking papers: The camera takes the picture while the outline rests, not at the moment it jumps to the ground.\n[NEW] Labels and receipts: Long, narrow papers are now taken by themselves.\n[NEW] The Speed menu: Choose in one place how fast the picture is taken and how long it stays afterwards.\n[CHANGED] Manual crop: The corners are see-through, and a loupe above the finger shows the place enlarged.\n[CHANGED] Business cards and diagnostics: Business cards begin with Auto. Diagnostics start at the most detailed level, stay on the phone only and can be switched off."
   },
   "abis": {
     "arm64-v8a": {
-      "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.8.0/SIGNUM-PDF-v1.8.0-STABLE.apk",
-      "sha256": "953d2b498848aed3ecf354404c3fd3dc7c5a1084e0103f8f3684b80d974ff6d5",
-      "sizeBytes": 267455979
+      "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.8.1/SIGNUM-PDF-v1.8.1-STABLE.apk",
+      "sha256": "d000b195ba78d8610a46b3feceb2532f63b518d9b3895ce6b587bcd5662d0ddc",
+      "sizeBytes": 267476932
     },
     "armeabi-v7a": {
-      "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.8.0/SIGNUM-PDF-v1.8.0-STABLE-armeabi-v7a.apk",
-      "sha256": "e932e5f406e7b8c6675c0d5aef170287b291d5a97f19cec237dfd39786fbc9c3",
-      "sizeBytes": 241076880
+      "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.8.1/SIGNUM-PDF-v1.8.1-STABLE-armeabi-v7a.apk",
+      "sha256": "7dcf3863920078b9cd5906336e50008f95b24a9f02f4e7a1aac9142b1f28e72f",
+      "sizeBytes": 241097838
     }
   },
   "details": {
-    "bs": "[NOVO] Četiri ikone lijevo\nDodaj, Tekst, Oblici i Pomjeri su uvijek tu, kod čitanja i kod uređivanja. Kanta se pojavi kad nešto izaberete.\n\n[PROMIJENJENO] Novi meniji\nNiski, u dvije trake, pa dokument ostaje vidljiv. Pomjerate ih gdje želite i sklonite dugmetom Sakrij.\n\n[PROMIJENJENO] Čuvanje\nSignum uvijek prvo pita: kopija, preko originala, drugi format ili zaključano.\n\n[NOVO] Pretraga\nNa početnoj nađe svaki alat i sve PDF dokumente na telefonu po imenu.\n\n[NOVO] Označavanje\nUz izabrane riječi odmah stoje Istakni, Podvuci, Precrtaj, Bilješka i Kopiraj.\n\n[ISPRAVLJENO] Ažuriranje\nPitanje Androida se pokaže jednom, a dijagnostika zapiše razlog ako nešto ne uspije.",
-    "en": "[NEW] Four icons on the left\nInsert, Text, Shapes and Move are always there, while reading and while editing. The bin comes when something is chosen.\n\n[CHANGED] New menus\nLow, two rows at a time, so the document stays in view. Drag them where you like and put them away with Hide.\n\n[CHANGED] Saving\nSignum always asks first: a copy, over the original, another format or locked.\n\n[NEW] Search\nOn the first screen it finds every tool and all PDFs on the phone by name.\n\n[NEW] Marking\nHighlight, Underline, Strike, Note and Copy stand right beside the chosen words.\n\n[FIXED] Update\nAndroid asks only once, and diagnostics note the reason if something does not work."
+    "bs": "[NOVO] SD3 za dokumente\nPapir ispadne čist i kad leži na šarenom stolnjaku: uska traka podloge uz ivicu, zrnca i plavkast ton nestaju. SD3 je sada početni filter; vaš drugi izbor ostaje.\n\n[ISPRAVLJENO] Slikanje papira\nKamera slika tek kad okvir miruje, ne u trenutku kad skoči na podlogu.\n\n[NOVO] Naljepnice i računi\nDugi i uski papiri se sada slikaju sami.\n\n[NOVO] Meni Brzina\nNa jednom mjestu birate koliko brzo se slika i koliko dugo slika ostaje poslije.\n\n[PROMIJENJENO] Ručno izrezivanje\nUglovi su prozirni, a lupa iznad prsta pokazuje uvećano mjesto.\n\n[PROMIJENJENO] Vizitke i dijagnostika\nVizitke počinju s filterom Auto. Dijagnostika je od početka na najdetaljnijem nivou, ostaje samo na telefonu i može se isključiti.",
+    "en": "[NEW] SD3 for documents\nPaper comes out clean even on a patterned table cloth: a narrow strip of the ground at the edge, grain and a blue cast go away. SD3 is now the starting filter; another choice of yours stays.\n\n[FIXED] Taking papers\nThe camera takes the picture while the outline rests, not at the moment it jumps to the ground.\n\n[NEW] Labels and receipts\nLong, narrow papers are now taken by themselves.\n\n[NEW] The Speed menu\nChoose in one place how fast the picture is taken and how long it stays afterwards.\n\n[CHANGED] Manual crop\nThe corners are see-through, and a loupe above the finger shows the place enlarged.\n\n[CHANGED] Business cards and diagnostics\nBusiness cards begin with Auto. Diagnostics start at the most detailed level, stay on the phone only and can be switched off."
   },
   "support": {
     "3": "https://buy.stripe.com/28EbIVeaK8DTghF1IF5gc00",
