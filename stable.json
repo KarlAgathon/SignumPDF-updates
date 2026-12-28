@@ -1,33 +1,35 @@
 {
   "channel": "stable",
   "packageName": "io.github.karlagathon.signumpdf",
-  "versionCode": 176,
-  "versionName": "1.8.1",
-  "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.8.1/SIGNUM-PDF-v1.8.1-STABLE.apk",
-  "sha256": "d000b195ba78d8610a46b3feceb2532f63b518d9b3895ce6b587bcd5662d0ddc",
-  "sizeBytes": 267476932,
+  "versionCode": 177,
+  "versionName": "1.8.2",
+  "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.8.2/SIGNUM-PDF-v1.8.2-STABLE.apk",
+  "sha256": "1b75275ea1b6f8f1734d137d9501b9ff57a7ff0ed8554ea3520c95cb3beb3594",
+  "sizeBytes": 267502534,
   "certSha256": "c62672aa3282d152ccdc62426bce3e01822f7ed0a68ce8ee831bf7baf600929b",
   "minSdk": 26,
-  "published": "2026-12-27",
+  "published": "2026-12-28",
   "notes": {
-    "bs": "[NOVO] SD3 za dokumente: Papir ispadne čist i kad leži na šarenom stolnjaku: uska traka podloge uz ivicu, zrnca i plavkast ton nestaju. SD3 je sada početni filter; vaš drugi izbor ostaje.\n[ISPRAVLJENO] Slikanje papira: Kamera slika tek kad okvir miruje, ne u trenutku kad skoči na podlogu.\n[NOVO] Naljepnice i računi: Dugi i uski papiri se sada slikaju sami.\n[NOVO] Meni Brzina: Na jednom mjestu birate koliko brzo se slika i koliko dugo slika ostaje poslije.\n[PROMIJENJENO] Ručno izrezivanje: Uglovi su prozirni, a lupa iznad prsta pokazuje uvećano mjesto.\n[PROMIJENJENO] Vizitke i dijagnostika: Vizitke počinju s filterom Auto. Dijagnostika je od početka na najdetaljnijem nivou, ostaje samo na telefonu i može se isključiti.",
-    "en": "[NEW] SD3 for documents: Paper comes out clean even on a patterned table cloth: a narrow strip of the ground at the edge, grain and a blue cast go away. SD3 is now the starting filter; another choice of yours stays.\n[FIXED] Taking papers: The camera takes the picture while the outline rests, not at the moment it jumps to the ground.\n[NEW] Labels and receipts: Long, narrow papers are now taken by themselves.\n[NEW] The Speed menu: Choose in one place how fast the picture is taken and how long it stays afterwards.\n[CHANGED] Manual crop: The corners are see-through, and a loupe above the finger shows the place enlarged.\n[CHANGED] Business cards and diagnostics: Business cards begin with Auto. Diagnostics start at the most detailed level, stay on the phone only and can be switched off."
+    "bs": "[NEW] Prikaz: Tri tačke, pa Prikaz: Skrolanje, Jedna, Listanje ili Smart, a na širokom ekranu i Dvije. Izaberete jednom i svaki dokument se tako otvara, ili samo taj jedan.\n[NEW] Razmak između stranica: Stranice su jasno odvojene, s brojem stranice između njih. U Prikazu se razmak može isključiti.\n[NEW] Postavke: Sve stoji u redovima, po grupama. Dugme na dnu kaže koliko ih još ima.\n[NEW] Ručno izrezivanje: Cijela ivica se povlači za sredinu. Dugmad su u jednom niskom redu, pa papir ima više mjesta, a ostali alati su pod Više.",
+    "en": "[NEW] View: Three dots, then View: Scroll, Single, Page turn or Smart, and Two pages on a wide screen. Choose once and every document opens that way, or only this one.\n[NEW] Space between pages: Pages stand clearly apart, with the page number between them. It can be switched off under View.\n[NEW] Settings: Everything stands in rows, by group. A button at the bottom says how many are still below.\n[NEW] Manual crop: A whole side can be moved at its middle. The buttons are in one low row, so the page gets more room; the other tools are behind More.",
+    "de": "[NEW] Ansicht: Drei Punkte, dann Ansicht: Scrollen, Einzeln, Blättern oder Smart, auf breiten Bildschirmen auch Zwei Seiten. Einmal gewählt, öffnet sich jedes Dokument so, oder nur dieses eine.\n[NEW] Abstand zwischen Seiten: Die Seiten sind klar getrennt, mit der Seitenzahl dazwischen. Unter Ansicht lässt sich der Abstand ausschalten.\n[NEW] Einstellungen: Alles steht in Zeilen, nach Gruppen geordnet. Eine Taste unten zeigt, wie viele noch folgen.\n[NEW] Manuell zuschneiden: Eine ganze Kante lässt sich in ihrer Mitte verschieben. Die Tasten stehen in einer niedrigen Zeile, so bekommt das Papier mehr Platz. Die anderen Werkzeuge sind unter Mehr."
   },
   "abis": {
     "arm64-v8a": {
-      "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.8.1/SIGNUM-PDF-v1.8.1-STABLE.apk",
-      "sha256": "d000b195ba78d8610a46b3feceb2532f63b518d9b3895ce6b587bcd5662d0ddc",
-      "sizeBytes": 267476932
+      "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.8.2/SIGNUM-PDF-v1.8.2-STABLE.apk",
+      "sha256": "1b75275ea1b6f8f1734d137d9501b9ff57a7ff0ed8554ea3520c95cb3beb3594",
+      "sizeBytes": 267502534
     },
     "armeabi-v7a": {
-      "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.8.1/SIGNUM-PDF-v1.8.1-STABLE-armeabi-v7a.apk",
-      "sha256": "7dcf3863920078b9cd5906336e50008f95b24a9f02f4e7a1aac9142b1f28e72f",
-      "sizeBytes": 241097838
+      "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.8.2/SIGNUM-PDF-v1.8.2-STABLE-armeabi-v7a.apk",
+      "sha256": "2e2779e140d67abf772e3566b45def3853cc294bb8b1ee00916501aebc8e3ab3",
+      "sizeBytes": 241123438
     }
   },
   "details": {
-    "bs": "[NOVO] SD3 za dokumente\nPapir ispadne čist i kad leži na šarenom stolnjaku: uska traka podloge uz ivicu, zrnca i plavkast ton nestaju. SD3 je sada početni filter; vaš drugi izbor ostaje.\n\n[ISPRAVLJENO] Slikanje papira\nKamera slika tek kad okvir miruje, ne u trenutku kad skoči na podlogu.\n\n[NOVO] Naljepnice i računi\nDugi i uski papiri se sada slikaju sami.\n\n[NOVO] Meni Brzina\nNa jednom mjestu birate koliko brzo se slika i koliko dugo slika ostaje poslije.\n\n[PROMIJENJENO] Ručno izrezivanje\nUglovi su prozirni, a lupa iznad prsta pokazuje uvećano mjesto.\n\n[PROMIJENJENO] Vizitke i dijagnostika\nVizitke počinju s filterom Auto. Dijagnostika je od početka na najdetaljnijem nivou, ostaje samo na telefonu i može se isključiti.",
-    "en": "[NEW] SD3 for documents\nPaper comes out clean even on a patterned table cloth: a narrow strip of the ground at the edge, grain and a blue cast go away. SD3 is now the starting filter; another choice of yours stays.\n\n[FIXED] Taking papers\nThe camera takes the picture while the outline rests, not at the moment it jumps to the ground.\n\n[NEW] Labels and receipts\nLong, narrow papers are now taken by themselves.\n\n[NEW] The Speed menu\nChoose in one place how fast the picture is taken and how long it stays afterwards.\n\n[CHANGED] Manual crop\nThe corners are see-through, and a loupe above the finger shows the place enlarged.\n\n[CHANGED] Business cards and diagnostics\nBusiness cards begin with Auto. Diagnostics start at the most detailed level, stay on the phone only and can be switched off."
+    "bs": "[NEW] Prikaz\nTri tačke, pa Prikaz: Skrolanje, Jedna, Listanje ili Smart, a na širokom ekranu i Dvije. Izaberete jednom i svaki dokument se tako otvara, ili samo taj jedan.\n\n[NEW] Razmak između stranica\nStranice su jasno odvojene, s brojem stranice između njih. U Prikazu se razmak može isključiti.\n\n[NEW] Postavke\nSve stoji u redovima, po grupama. Dugme na dnu kaže koliko ih još ima.\n\n[NEW] Ručno izrezivanje\nCijela ivica se povlači za sredinu. Dugmad su u jednom niskom redu, pa papir ima više mjesta, a ostali alati su pod Više.",
+    "en": "[NEW] View\nThree dots, then View: Scroll, Single, Page turn or Smart, and Two pages on a wide screen. Choose once and every document opens that way, or only this one.\n\n[NEW] Space between pages\nPages stand clearly apart, with the page number between them. It can be switched off under View.\n\n[NEW] Settings\nEverything stands in rows, by group. A button at the bottom says how many are still below.\n\n[NEW] Manual crop\nA whole side can be moved at its middle. The buttons are in one low row, so the page gets more room; the other tools are behind More.",
+    "de": "[NEW] Ansicht\nDrei Punkte, dann Ansicht: Scrollen, Einzeln, Blättern oder Smart, auf breiten Bildschirmen auch Zwei Seiten. Einmal gewählt, öffnet sich jedes Dokument so, oder nur dieses eine.\n\n[NEW] Abstand zwischen Seiten\nDie Seiten sind klar getrennt, mit der Seitenzahl dazwischen. Unter Ansicht lässt sich der Abstand ausschalten.\n\n[NEW] Einstellungen\nAlles steht in Zeilen, nach Gruppen geordnet. Eine Taste unten zeigt, wie viele noch folgen.\n\n[NEW] Manuell zuschneiden\nEine ganze Kante lässt sich in ihrer Mitte verschieben. Die Tasten stehen in einer niedrigen Zeile, so bekommt das Papier mehr Platz. Die anderen Werkzeuge sind unter Mehr."
   },
   "support": {
     "3": "https://buy.stripe.com/28EbIVeaK8DTghF1IF5gc00",
