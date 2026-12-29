@@ -1,35 +1,35 @@
 {
   "channel": "stable",
   "packageName": "io.github.karlagathon.signumpdf",
-  "versionCode": 177,
-  "versionName": "1.8.2",
-  "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.8.2/SIGNUM-PDF-v1.8.2-STABLE.apk",
-  "sha256": "1b75275ea1b6f8f1734d137d9501b9ff57a7ff0ed8554ea3520c95cb3beb3594",
-  "sizeBytes": 267502534,
+  "versionCode": 178,
+  "versionName": "1.8.3",
+  "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.8.3/SIGNUM-PDF-v1.8.3-STABLE.apk",
+  "sha256": "983ccc0c678978ef60eb57df551e75cbd80662cdc26e372d6b9bba52cb19950d",
+  "sizeBytes": 267523356,
   "certSha256": "c62672aa3282d152ccdc62426bce3e01822f7ed0a68ce8ee831bf7baf600929b",
   "minSdk": 26,
-  "published": "2026-12-28",
+  "published": "2026-12-29",
   "notes": {
-    "bs": "[NEW] Prikaz: Tri tačke, pa Prikaz: Skrolanje, Jedna, Listanje ili Smart, a na širokom ekranu i Dvije. Izaberete jednom i svaki dokument se tako otvara, ili samo taj jedan.\n[NEW] Razmak između stranica: Stranice su jasno odvojene, s brojem stranice između njih. U Prikazu se razmak može isključiti.\n[NEW] Postavke: Sve stoji u redovima, po grupama. Dugme na dnu kaže koliko ih još ima.\n[NEW] Ručno izrezivanje: Cijela ivica se povlači za sredinu. Dugmad su u jednom niskom redu, pa papir ima više mjesta, a ostali alati su pod Više.",
-    "en": "[NEW] View: Three dots, then View: Scroll, Single, Page turn or Smart, and Two pages on a wide screen. Choose once and every document opens that way, or only this one.\n[NEW] Space between pages: Pages stand clearly apart, with the page number between them. It can be switched off under View.\n[NEW] Settings: Everything stands in rows, by group. A button at the bottom says how many are still below.\n[NEW] Manual crop: A whole side can be moved at its middle. The buttons are in one low row, so the page gets more room; the other tools are behind More.",
-    "de": "[NEW] Ansicht: Drei Punkte, dann Ansicht: Scrollen, Einzeln, Blättern oder Smart, auf breiten Bildschirmen auch Zwei Seiten. Einmal gewählt, öffnet sich jedes Dokument so, oder nur dieses eine.\n[NEW] Abstand zwischen Seiten: Die Seiten sind klar getrennt, mit der Seitenzahl dazwischen. Unter Ansicht lässt sich der Abstand ausschalten.\n[NEW] Einstellungen: Alles steht in Zeilen, nach Gruppen geordnet. Eine Taste unten zeigt, wie viele noch folgen.\n[NEW] Manuell zuschneiden: Eine ganze Kante lässt sich in ihrer Mitte verschieben. Die Tasten stehen in einer niedrigen Zeile, so bekommt das Papier mehr Platz. Die anderen Werkzeuge sind unter Mehr."
+    "bs": "[NEW] Otvaranje i čuvanje: Zlatna linija otkriva prvu stranicu dok se dokument otvara, i u Smartu. Kod čuvanja velikog dokumenta zlatni rub se zatvori tek kad je sve sačuvano i provjereno.\n[NEW] Izrezivanje: Papir se sam približi, a trake su niže. Omjer i Slobodno su odmah u redu, Odustani je ✕ gore lijevo, a lupa radi i kad se vuče cijela ivica.\n[FASTER] Smart: Tekst se priprema samo jednom dok je dokument otvoren. Kad se vratite u Smart, odmah je tu.\n[NEW] Stranica i Slaganje: Stranica vodi na stranicu, a u Slaganju se stranice premještaju, okreću i brišu. Ista imena i ikone su svugdje.\n[NEW] Dotjerujem: Poslije skeniranja papir ostaje čist, a ispod piše kad je slika gotova.",
+    "en": "[NEW] Opening and saving: A golden line uncovers the first page while a document opens, in Smart too. When a large document is saved, the golden edge closes only once everything is written and checked.\n[NEW] Crop: The paper comes near by itself and the bars are lower. Ratio and Free stand right in the row, Cancel is the ✕ at the top left, and the magnifier also works while a whole side is moved.\n[FASTER] Smart: The text is prepared only once while the document is open. When you come back to Smart, it is there at once.\n[NEW] Page and Arrange: Page takes you to a page; in Arrange pages are moved, turned and removed. The same names and icons everywhere.\n[NEW] Polishing: After scanning the paper stays clean, and a line under it says when the picture is finished.",
+    "de": "[NEW] Öffnen und Speichern: Beim Öffnen deckt eine goldene Linie die erste Seite auf, auch in Smart. Beim Speichern großer Dokumente schließt sich der goldene Rand erst, wenn alles geschrieben und geprüft ist.\n[NEW] Zuschneiden: Das Papier rückt von selbst näher, die Leisten sind niedriger. Verhältnis und Frei stehen direkt in der Zeile, Abbrechen ist das ✕ oben links, und die Lupe hilft auch beim Verschieben einer ganzen Kante.\n[FASTER] Smart: Der Text wird nur einmal vorbereitet, solange das Dokument offen ist. Beim nächsten Wechsel zu Smart ist er sofort da.\n[NEW] Seite und Ordnen: Seite springt zu einer Seite, unter Ordnen werden Seiten verschoben, gedreht und gelöscht. Überall gleiche Namen und Symbole.\n[NEW] Feinschliff: Nach dem Scannen bleibt das Papier frei, darunter steht, wann das Bild fertig ist."
   },
   "abis": {
     "arm64-v8a": {
-      "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.8.2/SIGNUM-PDF-v1.8.2-STABLE.apk",
-      "sha256": "1b75275ea1b6f8f1734d137d9501b9ff57a7ff0ed8554ea3520c95cb3beb3594",
-      "sizeBytes": 267502534
+      "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.8.3/SIGNUM-PDF-v1.8.3-STABLE.apk",
+      "sha256": "983ccc0c678978ef60eb57df551e75cbd80662cdc26e372d6b9bba52cb19950d",
+      "sizeBytes": 267523356
     },
     "armeabi-v7a": {
-      "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.8.2/SIGNUM-PDF-v1.8.2-STABLE-armeabi-v7a.apk",
-      "sha256": "2e2779e140d67abf772e3566b45def3853cc294bb8b1ee00916501aebc8e3ab3",
-      "sizeBytes": 241123438
+      "apkUrl": "https://github.com/KarlAgathon/SignumPDF/releases/download/v1.8.3/SIGNUM-PDF-v1.8.3-STABLE-armeabi-v7a.apk",
+      "sha256": "12b43f0371da7795b71c80d4f120ba3ef41d8a3ead2be7792d377bb6f53a2187",
+      "sizeBytes": 241144271
     }
   },
   "details": {
-    "bs": "[NEW] Prikaz\nTri tačke, pa Prikaz: Skrolanje, Jedna, Listanje ili Smart, a na širokom ekranu i Dvije. Izaberete jednom i svaki dokument se tako otvara, ili samo taj jedan.\n\n[NEW] Razmak između stranica\nStranice su jasno odvojene, s brojem stranice između njih. U Prikazu se razmak može isključiti.\n\n[NEW] Postavke\nSve stoji u redovima, po grupama. Dugme na dnu kaže koliko ih još ima.\n\n[NEW] Ručno izrezivanje\nCijela ivica se povlači za sredinu. Dugmad su u jednom niskom redu, pa papir ima više mjesta, a ostali alati su pod Više.",
-    "en": "[NEW] View\nThree dots, then View: Scroll, Single, Page turn or Smart, and Two pages on a wide screen. Choose once and every document opens that way, or only this one.\n\n[NEW] Space between pages\nPages stand clearly apart, with the page number between them. It can be switched off under View.\n\n[NEW] Settings\nEverything stands in rows, by group. A button at the bottom says how many are still below.\n\n[NEW] Manual crop\nA whole side can be moved at its middle. The buttons are in one low row, so the page gets more room; the other tools are behind More.",
-    "de": "[NEW] Ansicht\nDrei Punkte, dann Ansicht: Scrollen, Einzeln, Blättern oder Smart, auf breiten Bildschirmen auch Zwei Seiten. Einmal gewählt, öffnet sich jedes Dokument so, oder nur dieses eine.\n\n[NEW] Abstand zwischen Seiten\nDie Seiten sind klar getrennt, mit der Seitenzahl dazwischen. Unter Ansicht lässt sich der Abstand ausschalten.\n\n[NEW] Einstellungen\nAlles steht in Zeilen, nach Gruppen geordnet. Eine Taste unten zeigt, wie viele noch folgen.\n\n[NEW] Manuell zuschneiden\nEine ganze Kante lässt sich in ihrer Mitte verschieben. Die Tasten stehen in einer niedrigen Zeile, so bekommt das Papier mehr Platz. Die anderen Werkzeuge sind unter Mehr."
+    "bs": "[NEW] Otvaranje i čuvanje\nZlatna linija otkriva prvu stranicu dok se dokument otvara, i u Smartu. Kod čuvanja velikog dokumenta zlatni rub se zatvori tek kad je sve sačuvano i provjereno.\n\n[NEW] Izrezivanje\nPapir se sam približi, a trake su niže. Omjer i Slobodno su odmah u redu, Odustani je ✕ gore lijevo, a lupa radi i kad se vuče cijela ivica.\n\n[FASTER] Smart\nTekst se priprema samo jednom dok je dokument otvoren. Kad se vratite u Smart, odmah je tu.\n\n[NEW] Stranica i Slaganje\nStranica vodi na stranicu, a u Slaganju se stranice premještaju, okreću i brišu. Ista imena i ikone su svugdje.\n\n[NEW] Dotjerujem\nPoslije skeniranja papir ostaje čist, a ispod piše kad je slika gotova.",
+    "en": "[NEW] Opening and saving\nA golden line uncovers the first page while a document opens, in Smart too. When a large document is saved, the golden edge closes only once everything is written and checked.\n\n[NEW] Crop\nThe paper comes near by itself and the bars are lower. Ratio and Free stand right in the row, Cancel is the ✕ at the top left, and the magnifier also works while a whole side is moved.\n\n[FASTER] Smart\nThe text is prepared only once while the document is open. When you come back to Smart, it is there at once.\n\n[NEW] Page and Arrange\nPage takes you to a page; in Arrange pages are moved, turned and removed. The same names and icons everywhere.\n\n[NEW] Polishing\nAfter scanning the paper stays clean, and a line under it says when the picture is finished.",
+    "de": "[NEW] Öffnen und Speichern\nBeim Öffnen deckt eine goldene Linie die erste Seite auf, auch in Smart. Beim Speichern großer Dokumente schließt sich der goldene Rand erst, wenn alles geschrieben und geprüft ist.\n\n[NEW] Zuschneiden\nDas Papier rückt von selbst näher, die Leisten sind niedriger. Verhältnis und Frei stehen direkt in der Zeile, Abbrechen ist das ✕ oben links, und die Lupe hilft auch beim Verschieben einer ganzen Kante.\n\n[FASTER] Smart\nDer Text wird nur einmal vorbereitet, solange das Dokument offen ist. Beim nächsten Wechsel zu Smart ist er sofort da.\n\n[NEW] Seite und Ordnen\nSeite springt zu einer Seite, unter Ordnen werden Seiten verschoben, gedreht und gelöscht. Überall gleiche Namen und Symbole.\n\n[NEW] Feinschliff\nNach dem Scannen bleibt das Papier frei, darunter steht, wann das Bild fertig ist."
   },
   "support": {
     "3": "https://buy.stripe.com/28EbIVeaK8DTghF1IF5gc00",
